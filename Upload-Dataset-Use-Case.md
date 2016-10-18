@@ -30,5 +30,15 @@ Secondary Reviewer:
 
 ##User Requirements:
 * Allow users to upload/link datasets to the server for sharing.
-System Requirements:
-* The same as the system requirements of ***Download-Info***
+##System Requirements:
+1. Internet/Network Connection  
+  * A strong network connection with an enough bandwidth to handle the traffic of a reasonable number of users upload or download at the same time.
+  * A backup internet connection in case the primary connection is down.
+2. Website
+  * A simple, straightforward interface for Researcher, students, data scientist and system admin.
+  * A domain for users easy to remember.
+3. Server
+  * A server with sufficient computer power and storage for running of the system. 
+  * A server can be hosted locally or in the cloud like amazon AWS, Microsoft Azure. 
+  * The server should be compatible with the technologies the system is built upon. i.e. if hosted on a local network, this should be a web server capable of handling HTML, RDBMS, etc.
+  * The user will require a device capable of accessing the host network or internet and capable of running a web application to access the site.
