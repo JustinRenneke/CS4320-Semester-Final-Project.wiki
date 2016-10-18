@@ -6,7 +6,7 @@ Secondary Reviewer: Wenqiang Bo
 A user wishes to add SNC files for a dataset already uploaded to the server. The user will provide a link to the dataset that will be found on the server using its SHA1 code.
 
 ##Functional Requirements
-1. The system will have a place to accept the link to dataset in the server database
+1. The system will have a place to accept the link to the dataset in the server database
 2. The system will have a place to upload scripts (if provided) to server database
 3. The system will have a place to upload Jupyter Notebooks (if provided), docker config files (if provided) or link to "Generate Config Settings" 
 4. The system will have the ability to search database of existing datasets using SHA1 code and edit them by adding new files
