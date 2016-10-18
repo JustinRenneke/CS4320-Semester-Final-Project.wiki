@@ -5,6 +5,7 @@ Reviewed by Scott Wolcott
 Note: All appropriate constructors, setters, and getters are assumed to exist to avoid clutter.
 
 // userClass acts as a container for all user related data and facilitates logins, associating users with projects, access permissions, etc.
+
 **userClass** {  
 userId:Int  
 userName:String  
@@ -19,6 +20,7 @@ associatedProjects: String
 }
  
 // userListClass is a container class for userClass that allows for easier tracking and manipulation of userClass instantiations
+
 **userListClass**{  
 userListID:Int  
 userListName:String  
@@ -27,6 +29,7 @@ Description:String
 }
 
 // DataSetClass is a class representing a DataSet as defined in the OCDX specifications
+
 **DataSetClass** {  
 DataSetId:Int  
 DataSetName:String  
@@ -42,6 +45,7 @@ LastModifiedBy:String
 }
 
 // ManifestClass handles manifest related data as described by the OCDX specifications and controls associations between datasets and SNC files
+
 **ManifestClass** {  
 standardVersions: String  
 Creator: String  
@@ -55,6 +59,7 @@ AssociatedSNC: String
 }
 
 // SNC is simply a class describing an SNC set. The attributes of this need to be flushed out, but it is related to one or more DataSets via the ManifestClass
+
 **SNC**{  
 Scripts  
 Notebooks  
@@ -62,6 +67,7 @@ ConfigFiles
 }
  
 // This is the overarching System level class that contains integral functionality needed to satisfy use cases and tie the above classes together into a coherent web that describes a functional OCDX repository
+
 **SystemClass** {  
 CurrentUser: userClass  
 CurrentTime:String  
