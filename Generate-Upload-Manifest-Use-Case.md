@@ -1,7 +1,5 @@
 #***Generate/Upload Manifest***
-
-Primary Author: Jakob Daugherty
-
+Primary Author: Jakob Daugherty  
 Secondary Reviewer: Scott Wolcott
 ##Use Case
 
