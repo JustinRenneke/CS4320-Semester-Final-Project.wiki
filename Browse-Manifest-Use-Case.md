@@ -1,7 +1,5 @@
 #***Browse Manifest***
-
-Primary Author: Scott Wolcott
-
+Primary Author: Scott Wolcott  
 Secondary Reviewer: Jakob Daugherty
 ##Description
 
