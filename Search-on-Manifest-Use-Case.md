@@ -1,6 +1,6 @@
 #***Search on Manifest***
 Primary Author: Justin Renneke  
-Secondary Reviewer:
+Secondary Reviewer: Matt Sommer
  
 ##Description
 A user will choose to search the site's database for datasets and corresponding SNC files using keywords. The manifest will be searched for these keywords.
