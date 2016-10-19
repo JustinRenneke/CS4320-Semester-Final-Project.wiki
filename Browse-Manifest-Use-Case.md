@@ -56,4 +56,4 @@ No manifests were found and thus none are displayed.
 
 ##Dependent Use Cases
 
-1. ***Search on Manifest***
+  * ***Search on Manifest***
