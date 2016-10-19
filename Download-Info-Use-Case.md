@@ -1,6 +1,12 @@
 #***Download-Info***
 Primary Author: Will Morrison  
 Secondary Reviewer: Justin Renneke
+
+## Description
+When a user has found a dataset or SNC files they are interested in, they can opt to download it
+onto their local machine. They can choose to download just the dataset or the SNC files with the
+dataset.
+
 ##Primary Actors:
 1. Researcher
 2. Students
@@ -41,4 +47,3 @@ Secondary Reviewer: Justin Renneke
   * A server can be hosted locally or in the cloud like amazon AWS, Microsoft Azure. 
   * The server should be compatible with the technologies the system is built upon. i.e. if hosted on a local network, this should be a web server capable of handling HTML, RDBMS, etc.
   * The user will require a device capable of accessing the host network or internet and capable of running a web application to access the site.
-
