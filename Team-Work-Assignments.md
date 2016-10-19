@@ -32,7 +32,7 @@ Primary Authors: Wenqiang Bo and Justin Renneke
 Reviewers: William Morrison and Scott Wolcott  
 
 ####Table Lists  
-Primary Authors: Scott Wolcott and Jakob Daugherty  
+Primary Authors: Jakob Daugherty and Scott Wolcott  
 Reviewers: Justin Renneke and Matt Sommer
 
 ####Screen Sketches  
