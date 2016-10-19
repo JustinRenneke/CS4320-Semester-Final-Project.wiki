@@ -21,5 +21,20 @@ Primary Author: Jakob Daugherty
 Secondary Reviewer: Scott Wolcott  
 
 Upload Dataset  
-Primary Author: Wenqiang Bo  
-Secondary Reviewer:  
+Primary Author: William Morrison 
+Secondary Reviewer:  Wenqiang Bo
+
+
+Design
+
+Class Lists  
+Primary Authors: Wenqiang Bo and Justin Renneke  
+Reviewers: Scott Wolcott and William Morrison  
+
+Table Lists  
+Primary Authors: Scott Wolcott and Jakob Daugherty  
+Reviewers: Justin Renneke and Matt Sommer
+
+Screen Sketches  
+Primary Authors: William Morrison and Matt Sommer
+Reviewers: Jakob Daugherty and Wenqiang Bo
