@@ -32,5 +32,17 @@ For a search on manifest operation, the following users have been identified:
   * Able to check the integrity of the downloaded datasets
   * Able to download selected datasets and allow user to choose the save location
 
+##Non-Functional Requirements:
+1. Redirect to login page if user validation fails
+1. The system will be built using a mixture of HTML, MySQL, and PHP and/or JavaScript because that is what the team is familiar with, and will be constrained by the capabilities of those technologies.
+1. Use hash value to check the integrity of the datasets before. If the current hash value of the dataset is different from the last correct modifying/uploading hash record, then system gives a warning.
+2. Use hash value to check the integrity of the downloaded datasets. If the hash value is different from the hash value of the same datasets on the server, then system gives a warning.
+3. If multiple datasets are selected for downloading, these datasets will be downloaded as one Zip file.
+4. Allow one user to download up to 1000 datasets at a time.
+5. Allow direct web browser download, FTP, BT, dropbox, google drive.
+1. The user must be able to upload multiple files to a dataset at once
+2. The user can rename files being uploaded and system checks for invalid characters (* , ; . ...etc.) and SQL injections
+3. The system records the date and time added for each file uploaded
+1. If the user does not have a complete manifest, then the system will display an error and no files will be generated/uploaded.
 
 
