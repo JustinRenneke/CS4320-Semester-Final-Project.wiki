@@ -16,21 +16,22 @@ dataset.
 ##Functional:
 1. Able to validate the users.
 2. Able to browse/search manifest.
-3. Able to select one or multiple datasets.
-4. Each selected dataset has the option to choose between download the dataset or the SNC files with the dataset
-5. Able to check the integrity of the datasets before downloading
-6. Able to check the integrity of the downloaded datasets
-7. Able to download selected datasets and allow user to choose the save location
-8. Able to compress multiple files into one Zip file.
-9. Have a maximum number of dataset for downloading at a time to avoid the overload/attack of server. 
-10. Provide alternative download methods
+3. Each selected dataset has the option to choose between download the dataset or the SNC files with the dataset
+4. Able to check the integrity of the datasets before downloading
+5. Able to check the integrity of the downloaded datasets
+6. Able to download selected datasets and allow user to choose the save location
+7. Able to compress multiple files into one Zip file.
+8. Have a maximum number of dataset for downloading at a time to avoid the overload/attack of server. 
+9. Provide alternative download methods
+10. Able to select one dataset. 
 
 ##Non-Functional:
 1. Use hash value to check the integrity of the datasets before. If the current hash value of the dataset is different from the last correct modifying/uploading hash record, then system gives a warning.
 2. Use hash value to check the integrity of the downloaded datasets. If the hash value is different from the hash value of the same datasets on the server, then system gives a warning.
 3. If multiple datasets are selected for downloading, these datasets will be downloaded as one Zip file.
-4. Allow one user to download up to 1000 datasets at a time.
-5. Allow direct web browser download, FTP, BT, dropbox, google drive. 
+4. Allow direct web browser download, FTP, BT, dropbox, google drive. 
+5. Able to select multiple datasets.
+
 
 ##User Requirements:
 1. Allow users to download dataset and SNC from server.
