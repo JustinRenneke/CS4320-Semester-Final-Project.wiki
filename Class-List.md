@@ -1,6 +1,6 @@
 #Class List
 Authored by: Wenqiang Bo and Justin Renneke  
-Reviewed by Scott Wolcott
+Reviewed by: Scott Wolcott and William Morrison
 
 Note: All appropriate constructors, setters, and getters are assumed to exist to avoid clutter.
 
