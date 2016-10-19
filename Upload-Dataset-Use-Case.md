@@ -1,6 +1,10 @@
 #***Upload Dataset***
 Primary Author: Wenqiang Bo  
-Secondary Reviewer: 
+Secondary Reviewer: Will Morrison
+
+## Description
+A researcher with a data set will come to our site to contribute their data set. They will also have the option to upload any SNC files (scripts, notebooks, and config files).
+
 ##Primary Actors:
 1. Researcher
 2. Students
