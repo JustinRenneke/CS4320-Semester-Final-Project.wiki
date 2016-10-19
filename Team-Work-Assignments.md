@@ -37,4 +37,4 @@ Reviewers: Justin Renneke and Matt Sommer
 
 ####Screen Sketches  
 Primary Authors: William Morrison and Matt Sommer  
-Reviewers: Jakob Daugherty and Wenqiang Bo  
+Reviewers: Wenqiang Bo and Jakob Daugherty  
