@@ -47,7 +47,7 @@ For a search on manifest operation, the following users have been identified:
 
 ##User Requirements:
 * A user requires the ability to search the repository for datasets and corresponding SNC files using keywords.
- 1. Allow users to download dataset and SNC from server.
+* Allow users to download dataset and SNC from server.
 * Ability for user to upload files to an existing dataset by searching datasets with SHA1 code
 Assuming completion of the Upload Data Set function, the user would be required to click the "Create Manifest" or "Upload Manifest" button on screen. This will produce either a file explorer, or various text areas, wherein the user will input the required information. Being either a manifest file to upload or completed text areas that will be compiled and saved as a manifest file.
 * Allow users to upload/link datasets to the server for sharing.
