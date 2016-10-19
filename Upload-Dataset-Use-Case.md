@@ -15,7 +15,7 @@ A researcher with a data set will come to our site to contribute their data set.
 1. Able to validate the user
 2. Allow to upload/link one or multiple dataset
 3. Allow user to select one or multiple datasets from local
-4. When upload the datasets, each dataset has the option to upload with/without SNC
+4. When uploading the datasets, each dataset has the option to upload with/without SNC
 5. Have backend version control for the scripts
 6. Have a limitation on maximum number and size of files for uploading at a time to avoid the overload/attack of the server.
 7. Able to restrict the format of the uploaded file and scan the safety of the file to avoid the virus and XSS injection. 
