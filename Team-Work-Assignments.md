@@ -9,7 +9,7 @@ Primary Author: Scott Wolcott
 Secondary Reviewer: Jakob Daugherty  
 
 ####Download-Info  
-Primary Author: Will Morrison
+Primary Author: Will Morrison  
 Secondary Reviewer: Justin Renneke  
 
 ####Contribute to Existing Dataset  
