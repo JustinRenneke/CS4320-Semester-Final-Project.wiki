@@ -29,7 +29,7 @@ Secondary Reviewer:  William Morrison
 
 ####Class Lists  
 Primary Authors: Wenqiang Bo and Justin Renneke  
-Reviewers: Scott Wolcott and William Morrison  
+Reviewers: William Morrison and Scott Wolcott  
 
 ####Table Lists  
 Primary Authors: Scott Wolcott and Jakob Daugherty  
