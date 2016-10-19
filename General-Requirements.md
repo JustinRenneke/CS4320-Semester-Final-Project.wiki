@@ -53,16 +53,7 @@ Assuming completion of the Upload Data Set function, the user would be required 
 * Allow users to upload/link datasets to the server for sharing.
 
 ##System Requirements:
-1. The system is required to be hosted on a local server or via a cloud services platform such as Amazon Web Services or Microsoft Azure. This server should be compatible with the technologies the system is built upon (i.e. a web server).
-1. The system requires a network or internet connection. This connection must have enough bandwidth to handle the traffic of a large number of concurrent users and it must have a backup connection in case of primary connection failure. If a cloud service is used, these things are assumed to be provided.
-1. The user will require a device capable of accessing the host network or internet and capable of running a web application to access the site.
-1. The server must have adequate hardware to operate the system including enough CPU, memory, and storage capacity to process simultaneous searches of a large database.
-1. The system will require a RDBMS platform such as MySQL to manage backend database storage of data.
-1. The importance of the data stored on the system will require that the system have multiple data backups, preferably offsite. This is assumed to be in place if using a cloud service.
 1. The system will require a backup power supply in case of power failure. This is assumed to be in place if using a cloud service.
-1. Internet/Network Connection  
-  * A strong network connection with an enough bandwidth to handle the traffic of a reasonable number of users upload or download at the same time.
-  * A backup internet connection in case the primary connection is down.
 2. Website
   * A simple, straightforward interface for Researcher, students, data scientist and system admin.
   * A domain for users easy to remember.
@@ -70,19 +61,11 @@ Assuming completion of the Upload Data Set function, the user would be required 
   * A server with sufficient computer power and storage for running of the system. 
   * A server can be hosted locally or in the cloud like amazon AWS, Microsoft Azure. 
   * The server should be compatible with the technologies the system is built upon. i.e. if hosted on a local network, this should be a web server capable of handling HTML, RDBMS, etc.
-  * The user will require a device capable of accessing the host network or internet and capable of running a web application to access the site.
-1. The system Internet Connection must be sufficient to handle upload and download of files of many users at once
+  * The importance of the data stored on the system will require that the system have multiple data backups, preferably offsite. This is assumed to be in place if using a cloud service.
 2. The system must have an accessible GUI for users to easily search and add datasets and files
 3. The system must have a storage system in place to keep a backup of all stored data and information
 The system will be required to have access to a database system for storing manifests.
 1. Internet/Network Connection  
   * A strong network connection with an enough bandwidth to handle the traffic of a reasonable number of users upload or download at the same time.
   * A backup internet connection in case the primary connection is down.
-2. Website
-  * A simple, straightforward interface for Researcher, students, data scientist and system admin.
-  * A domain for users easy to remember.
-3. Server
-  * A server with sufficient computer power and storage for running of the system. 
-  * A server can be hosted locally or in the cloud like amazon AWS, Microsoft Azure. 
-  * The server should be compatible with the technologies the system is built upon. i.e. if hosted on a local network, this should be a web server capable of handling HTML, RDBMS, etc.
   * The user will require a device capable of accessing the host network or internet and capable of running a web application to access the site.
