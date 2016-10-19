@@ -1,5 +1,8 @@
 #Table List
 
+Authored by: Jakob Daugherty and Scott Wolcott  
+Reviewed by: Justin Renneke and Matt Sommer
+
 ##Dataset
 The **Dataset** table will have columns indicating the user who created it, time and date of creation, links to the dataset, and a unique ID, which will serve as primary key and be used in the cross-reference table. Simply put, each row in the **Dataset** table represents a dataset, who uploaded it, and when.
 
