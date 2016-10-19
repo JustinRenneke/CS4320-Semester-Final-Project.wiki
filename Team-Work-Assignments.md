@@ -9,7 +9,7 @@ Primary Author: Scott Wolcott
 Secondary Reviewer: Jakob Daugherty  
 
 ####Download-Info  
-Primary Author: Wenqiang Bo  
+Primary Author: Will Morrison
 Secondary Reviewer: Justin Renneke  
 
 ####Contribute to Existing Dataset  
@@ -21,8 +21,8 @@ Primary Author: Jakob Daugherty
 Secondary Reviewer: Scott Wolcott  
 
 ####Upload Dataset  
-Primary Author: William Morrison  
-Secondary Reviewer:  Wenqiang Bo
+Primary Author: Wenqiang Bo  
+Secondary Reviewer:  William Morrison
 
 
 ###Design
