@@ -21,7 +21,7 @@ Primary Author: Jakob Daugherty
 Secondary Reviewer: Scott Wolcott  
 
 Upload Dataset  
-Primary Author: William Morrison 
+Primary Author: William Morrison  
 Secondary Reviewer:  Wenqiang Bo
 
 
@@ -36,5 +36,5 @@ Primary Authors: Scott Wolcott and Jakob Daugherty
 Reviewers: Justin Renneke and Matt Sommer
 
 Screen Sketches  
-Primary Authors: William Morrison and Matt Sommer
-Reviewers: Jakob Daugherty and Wenqiang Bo
+Primary Authors: William Morrison and Matt Sommer  
+Reviewers: Jakob Daugherty and Wenqiang Bo  
