@@ -9,4 +9,4 @@ The purpose of this project is to attempt to solve part of this problem by offer
 Team Members: Wenqiang Bo, Jakob Daugherty, William Morrison, Justin Renneke, Matt Sommer, Scott Wolcott
 
 ###Sprints
-[Sprint 1](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1)
+* [Sprint 1](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1)
