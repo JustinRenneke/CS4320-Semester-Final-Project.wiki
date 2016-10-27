@@ -1,4 +1,5 @@
 #Welcome to the CS4320-Semester-Final-Project wiki!
+Group 6
 
 ##Introduction and Project Summary
 The study of online behavior usually requires the gathering and analysis of large amounts of data. Up to this point, there has been no standardized procedure for gathering and analyzing these datasets and no centralized repository for their storage. This makes it very difficult, if not impossible, for the proper peer review of studies based on this data.
