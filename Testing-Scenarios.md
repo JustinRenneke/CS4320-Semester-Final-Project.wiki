@@ -1,0 +1,69 @@
+##Testing
+Primary Author: Justin Renneke
+
+
+**User Acceptance Test Scenarios:**
+User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.
+1 Test the outlined use cases by providing the end user a list of the use cases and any objects required to complete the tasks (for example, access to a data set for the Upload Data Set use case). 
+2 This testing environment should emulate real world usage conditions. 
+3 The following use cases should be tested:
++Browse Manifest
++Contribute to Existing Dataset
++Download Info
++Generate Upload Manifest
++Search on Manifest
++Upload Data Set
+4 In addition to the above use cases, the flow of the system should be tested from start to finish. Can the user create a new account, log in, upload a data set, generate or upload a manifest for the new data set, search the database to find the uploaded data set via browse manifest, view it, dowload it, and log out when done without any issues?
+
+
+**Unit Test Scenarios:** 
+The testing of single methods or functions during the coding process to validate functionality.
+Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.
+Login()
+Login with good info should flag the user as logged in and create the corresponding session variable
+Login with bad info should initiate a notification of rejected login
+CreateNewUser()
+Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)
+Ensure that new user information is input into proper database fields
+Verify username matches password in database
+DeleteUser()
+Ensure invalid parameters are handled correctly (i.e. user not in database, etc)
+Search database for user after execution to ensure user information is deleted
+UploadDataSet()
+Bad datasets or bad links to datasets should be rejected
+Check database to ensure dataset is correctly inserted into proper database field
+GenerateUploadManifest()
+If a manifest is to be uploaded, ensure invalid file types are not accepted.
+If a manifest is to be generated, ensure function checks that all required data is input before creating the manifest.
+Verify that the generated manifest returned by function is valid.
+List to be expanded as development continues...
+
+
+**Regression Testing:** 
+Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.
+Ensure login still works as expected
+Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL
+Test all links to ensure they lead to the correct url
+Ensure all pages led to by these links load correctly
+Test all Forms
+Check field default values
+Ensure only correct input type is accepted (i.e if a field is meant to accept a zip code, then it should only accept numbers)
+Verify user input is stored and used by the system
+Ensure database integrity
+
+
+**Integration Testing:** 
+Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.
+All links within the application should go to the correct page.
+Anytime the application is given functionality to interact with the database, the integration of these components should be tested. Correctness of update, insert, delete, etc into the database should be verified and the proper display of any information retrieved from the database should be verified.
+The log in system should be integrated across all web pages of the application. I.e. the logged in status of a user should persist across all web pages via a session variable until the session is ended and this should be tested for anytime a new page is added to the system.
+Anytime information is passed between web pages, it should be verified that this information is correctly received and displayed.
+
+
+**Verification vs Validation:**
+Verification answers the question, ‘Are we building the system in the correct way according to the requirements and design specifications?’ Is the system well-engineered and error free? This is done with unit testing, integration testing, and regression testing.
+
+
+Validation answers the question, ‘Are we building the right product to satisfy the customer’s needs?’ This is done with user acceptance testing.
+
+
