@@ -22,13 +22,13 @@ The testing of single methods or functions during the coding process to validate
 2. Login()  
   +Login with good info should flag the user as logged in and create the corresponding session variable  
   +Login with bad info should initiate a notification of rejected login  
-3. CreateNewUser()
-Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)
-Ensure that new user information is input into proper database fields
-Verify username matches password in database
-DeleteUser()
-Ensure invalid parameters are handled correctly (i.e. user not in database, etc)
-Search database for user after execution to ensure user information is deleted
+3. CreateNewUser()  
+  *Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
+  *Ensure that new user information is input into proper database fields  
+  *Verify username matches password in database  
+4. DeleteUser()  
+  *Ensure invalid parameters are handled correctly (i.e. user not in database, etc)  
+  *Search database for user after execution to ensure user information is deleted  
 UploadDataSet()
 Bad datasets or bad links to datasets should be rejected
 Check database to ensure dataset is correctly inserted into proper database field
