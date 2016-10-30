@@ -22,6 +22,7 @@ The testing of single methods or functions during the coding process to validate
 2. Login()
   1. Login with good info should flag the user as logged in and create the corresponding session variable
   2. Login with bad info should initiate a notification of rejected login
+..
 3. CreateNewUser()
 Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)
 Ensure that new user information is input into proper database fields
