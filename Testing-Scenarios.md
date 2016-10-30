@@ -7,8 +7,8 @@ User acceptance testing is done by the end user to ensure all desired functional
 1. Test the outlined use cases by providing the end user a list of the use cases and any objects required to complete the tasks (for example, access to a data set for the Upload Data Set use case). 
 2. This testing environment should emulate real world usage conditions. 
 3. The following use cases should be tested:
-+Browse Manifest
-+Contribute to Existing Dataset
+*Browse Manifest  
+*Contribute to Existing Dataset 
 +Download Info
 +Generate Upload Manifest
 +Search on Manifest
