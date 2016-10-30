@@ -20,8 +20,8 @@ User acceptance testing is done by the end user to ensure all desired functional
 The testing of single methods or functions during the coding process to validate functionality.  
 1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
 2. Login()  
-  +Login with good info should flag the user as logged in and create the corresponding session variable  
-  +Login with bad info should initiate a notification of rejected login  
+  *Login with good info should flag the user as logged in and create the corresponding session variable  
+  *Login with bad info should initiate a notification of rejected login  
 3. CreateNewUser()  
   *Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
   *Ensure that new user information is input into proper database fields  
@@ -29,35 +29,35 @@ The testing of single methods or functions during the coding process to validate
 4. DeleteUser()  
   *Ensure invalid parameters are handled correctly (i.e. user not in database, etc)  
   *Search database for user after execution to ensure user information is deleted  
-UploadDataSet()
-Bad datasets or bad links to datasets should be rejected
-Check database to ensure dataset is correctly inserted into proper database field
-GenerateUploadManifest()
-If a manifest is to be uploaded, ensure invalid file types are not accepted.
-If a manifest is to be generated, ensure function checks that all required data is input before creating the manifest.
-Verify that the generated manifest returned by function is valid.
-List to be expanded as development continues...
+5. UploadDataSet()  
+  *Bad datasets or bad links to datasets should be rejected  
+  *Check database to ensure dataset is correctly inserted into proper database field  
+5. GenerateUploadManifest()  
+  *If a manifest is to be uploaded, ensure invalid file types are not accepted.  
+  *If a manifest is to be generated, ensure function checks that all required data is input before creating the manifest.  
+  *Verify that the generated manifest returned by function is valid.  
+6. List to be expanded as development continues...
 
 
 **Regression Testing:** 
-Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.
-Ensure login still works as expected
-Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL
-Test all links to ensure they lead to the correct url
-Ensure all pages led to by these links load correctly
-Test all Forms
-Check field default values
-Ensure only correct input type is accepted (i.e if a field is meant to accept a zip code, then it should only accept numbers)
-Verify user input is stored and used by the system
-Ensure database integrity
+Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
+1. Ensure login still works as expected  
+2. Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL  
+3. Test all links to ensure they lead to the correct URL  
+  *Ensure all pages led to by these links load correctly  
+4. Test all Forms  
+  *Check field default values  
+  *Ensure only correct input type is accepted (i.e if a field is meant to accept a zip code, then it should only accept numbers)  
+  *Verify user input is stored and used by the system  
+5. Ensure database integrity
 
 
 **Integration Testing:** 
 Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.
-All links within the application should go to the correct page.
-Anytime the application is given functionality to interact with the database, the integration of these components should be tested. Correctness of update, insert, delete, etc into the database should be verified and the proper display of any information retrieved from the database should be verified.
-The log in system should be integrated across all web pages of the application. I.e. the logged in status of a user should persist across all web pages via a session variable until the session is ended and this should be tested for anytime a new page is added to the system.
-Anytime information is passed between web pages, it should be verified that this information is correctly received and displayed.
+1. All links within the application should go to the correct page.  
+2. Anytime the application is given functionality to interact with the database, the integration of these components should be tested. Correctness of update, insert, delete, etc into the database should be verified and the proper display of any information retrieved from the database should be verified.  
+3. The log in system should be integrated across all web pages of the application. I.e. the logged in status of a user should persist across all web pages via a session variable until the session is ended and this should be tested for anytime a new page is added to the system.  
+4. Anytime information is passed between web pages, it should be verified that this information is correctly received and displayed.  
 
 
 **Verification vs Validation:**
