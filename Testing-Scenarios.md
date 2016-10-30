@@ -53,7 +53,7 @@ Periodic testing done whenever changes have been made to the system to validate 
 
 
 **Integration Testing:** 
-Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.
+Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.  
 1. All links within the application should go to the correct page.  
 2. Anytime the application is given functionality to interact with the database, the integration of these components should be tested. Correctness of update, insert, delete, etc into the database should be verified and the proper display of any information retrieved from the database should be verified.  
 3. The log in system should be integrated across all web pages of the application. I.e. the logged in status of a user should persist across all web pages via a session variable until the session is ended and this should be tested for anytime a new page is added to the system.  
