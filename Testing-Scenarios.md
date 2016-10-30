@@ -3,7 +3,7 @@ Primary Author: Justin Renneke
 
 
 **User Acceptance Test Scenarios:**
-User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.
+User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.  
 1. Test the outlined use cases by providing the end user a list of the use cases and any objects required to complete the tasks (for example, access to a data set for the Upload Data Set use case). 
 2. This testing environment should emulate real world usage conditions. 
 3. The following use cases should be tested:  
