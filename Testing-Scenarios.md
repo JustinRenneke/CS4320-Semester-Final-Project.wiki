@@ -12,8 +12,8 @@ User acceptance testing is done by the end user to ensure all desired functional
   3. Download Info
   4. Generate Upload Manifest
   5. Search on Manifest
-  6. Upload Data Set
-4 In addition to the above use cases, the flow of the system should be tested from start to finish. Can the user create a new account, log in, upload a data set, generate or upload a manifest for the new data set, search the database to find the uploaded data set via browse manifest, view it, dowload it, and log out when done without any issues?
+  6. Upload Data Set  
+4. In addition to the above use cases, the flow of the system should be tested from start to finish. Can the user create a new account, log in, upload a data set, generate or upload a manifest for the new data set, search the database to find the uploaded data set via browse manifest, view it, dowload it, and log out when done without any issues?
 
 
 **Unit Test Scenarios:** 
