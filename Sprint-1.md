@@ -54,3 +54,7 @@ We decided to implement our own login system, so we’re going to add a table th
 [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios):  
 Justin Renneke  
 Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/16b9e6ecfa1da8bf8c0e9ea7942f41222a61c02b)  
+
+[UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/html):  
+Will Morrison  
+Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5929803413da0ac160681723fa2f0617db581955)
