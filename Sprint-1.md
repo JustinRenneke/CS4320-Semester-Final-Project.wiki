@@ -58,3 +58,7 @@ Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-
 [UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/html):  
 Will Morrison  
 Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5929803413da0ac160681723fa2f0617db581955)
+
+[Seed Data](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/Seed%20Data):  
+Wenqiang Bo 
+Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a9d8f066509dff12abdc9d44b8f50dae7f52471)
