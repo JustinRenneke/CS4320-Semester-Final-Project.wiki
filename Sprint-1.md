@@ -59,6 +59,6 @@ Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-
 Wenqiang Bo 
 Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a9d8f066509dff12abdc9d44b8f50dae7f52471)
 
-[Database Table Creation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/dbinit.sql)
-Scott Wolcott
+[Database Table Creation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/dbinit.sql)  
+Scott Wolcott  
 Completed 10/31: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/d43a98f524a19d794157bd2393b624a94f4206ea)
