@@ -51,5 +51,6 @@ We decided to implement our own login system, so we’re going to add a table th
 
 
 ###**Task Completion Tracking and GitHub Hashes**  
-[Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios)  
+[Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios):  
+Justin Renneke  
 Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/16b9e6ecfa1da8bf8c0e9ea7942f41222a61c02b)  
