@@ -20,7 +20,7 @@ User acceptance testing is done by the end user to ensure all desired functional
 The testing of single methods or functions during the coding process to validate functionality.  
 1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
 2. Login()  
-  *Login with good info should flag the user as logged in and create the corresponding session variable  
+*Login with good info should flag the user as logged in and create the corresponding session variable  
   *Login with bad info should initiate a notification of rejected login  
 3. CreateNewUser()  
   *Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
