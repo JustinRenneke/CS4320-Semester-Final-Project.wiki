@@ -42,13 +42,9 @@ Will is working on building actual pages to model the UI, which will later have 
 
 Scott is finalizing ERD and tables, which he will hand off to Bo to implement in SQL and create seed data. 
 
-
 Justin is learning about how to code unit testing, because we have never done that before. 
 
-
 We decided to implement our own login system, so we’re going to add a table the database for users. 
-
-
 
 ###**Task Completion Tracking and GitHub Hashes**  
 [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios):  
@@ -62,3 +58,7 @@ Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-
 [Seed Data](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/Seed%20Data):  
 Wenqiang Bo 
 Completed 10/31: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a9d8f066509dff12abdc9d44b8f50dae7f52471)
+
+[Database Table Creation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/dbinit.sql)
+Scott Wolcott
+Completed 10/31: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/d43a98f524a19d794157bd2393b624a94f4206ea)
