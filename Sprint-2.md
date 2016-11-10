@@ -24,3 +24,8 @@ Will is doing this and helping to integrate the new pages into the overall websi
 Bo will get the user interface set up for this and adjust the database to support it.  
 Jakob will be setting up session variables and making sure the login system works overall across the app.  
 
+
+###**Task Completion Tracking and GitHub Hashes**  
+[SQL statements](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/DML):  
+Justin Renneke  
+Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1357ac1ca10fe1ef95102016d2222476364efdb5)  
