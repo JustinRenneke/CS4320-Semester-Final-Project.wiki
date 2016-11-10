@@ -24,6 +24,7 @@ Will is doing this and helping to integrate the new pages into the overall websi
 Bo will get the user interface set up for this and adjust the database to support it.  
 Jakob will be setting up session variables and making sure the login system works overall across the app.  
 
+In addition, Jakob is integrating the EC2 VM with the Git Repo so anything uploaded to the repo will also be found on the VM.
 
 ###**Task Completion Tracking and GitHub Hashes**  
 [SQL statements](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/DML):  
