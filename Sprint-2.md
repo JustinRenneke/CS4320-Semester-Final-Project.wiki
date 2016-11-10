@@ -32,6 +32,7 @@ Justin Renneke
 Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1357ac1ca10fe1ef95102016d2222476364efdb5)
 
 [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)
+
 [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)
 [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)
 [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)
