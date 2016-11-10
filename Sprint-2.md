@@ -31,10 +31,10 @@ In addition, Jakob is integrating the EC2 VM with the Git Repo so anything uploa
 Justin Renneke  
 Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1357ac1ca10fe1ef95102016d2222476364efdb5)
 
-* [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)
-* [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)
-* [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)
-* [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)
-* [Use Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)    
+[Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
+[Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
+[Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
+[Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)  
+[Use Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)       
 Wenqiang Bo  
 Completed 11/9: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/a30b147e5752624138c3819881359b1fa2977564)    
