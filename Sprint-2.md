@@ -19,7 +19,7 @@ Scott will write the statements for Update User Info, Update Person, Create user
 3. Stub-calls for all interactive elements of UI  
 Scott is doing this.  
 4. Begin UI elements  
-Will is doing this.  
+Will is doing this and helping to integrate the new pages into the overall website structure.
 5. Management of users / roles (User Accounts)  	
 Bo will get the user interface set up for this and adjust the database to support it.  
 Jakob will be setting up session variables and making sure the login system works overall across the app.  
