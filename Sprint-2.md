@@ -1,26 +1,26 @@
-#Sprint 2 Kickoff Minutes
-Meeting time and place: class room 11/3
-Everyone is here
+#Sprint 2 Kickoff Minutes  
+Meeting time and place: class room 11/3  
+Everyone is here  
 
-We reviewed sprint 1 and any issues that came up with it and how to fix those going forward, then discussed sprint 2 requirements and how to break up the work.
+We reviewed sprint 1 and any issues that came up with it and how to fix those going forward, then discussed sprint 2 requirements and how to break up the work.  
 
-To Do:
+To Do:  
 
-1. Sprint Documentation:
-Scott will compile the submission document and everyone will have a chance to review it before he submits.
-We will be individually responsible for updating parts of the wiki that correspond with our tasks.
-Justin will take care of any other miscellaneous wiki updates and meeting minutes.
+1. Sprint Documentation:  
+Scott will compile the submission document and everyone will have a chance to review it before he submits.  
+We will be individually responsible for updating parts of the wiki that correspond with our tasks.  
+Justin will take care of any other miscellaneous wiki updates and meeting minutes.  
 
-2. Have all insert, update and delete queries required for your application written. They should be separate files in your github REPO under a directory called “DML
-We are breaking this down by logically self-contained operations.
-Justin will write the statements for Create Manifest, Create SNC, and Delete User.
-Scott will write the statements for Update User Info, Update Person, Create user, and Create person.
+2. Have all insert, update and delete queries required for your application written. They should be separate files in your github REPO under a directory called “DML  
+We are breaking this down by logically self-contained operations.  
+Justin will write the statements for Create Manifest, Create SNC, and Delete User.  
+Scott will write the statements for Update User Info, Update Person, Create user, and Create person.  
 
-3.Stub-calls for all interactive elements of UI 
-Scott is doing this.
-4. Begin UI elements
-Will is doing this.
-5. Management of users / roles (User Accounts)	
-Bo will get the user interface set up for this and adjust the database to support it.
-Jakob will be setting up session variables and making sure the login system works overall across the app.
+3. Stub-calls for all interactive elements of UI  
+Scott is doing this.  
+4. Begin UI elements  
+Will is doing this.  
+5. Management of users / roles (User Accounts)  	
+Bo will get the user interface set up for this and adjust the database to support it.  
+Jakob will be setting up session variables and making sure the login system works overall across the app.  
 
