@@ -42,5 +42,6 @@ Completed 11/9: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-F
 [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/Site)  
 Largely integrated UI into Login  
 Will Morrison 
+
 Completed 11/10 [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-
 Project/commit/89db2c69d973289d33c04c3d3bdd5c01cfd9347d)   
