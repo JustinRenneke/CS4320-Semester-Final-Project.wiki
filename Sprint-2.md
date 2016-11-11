@@ -40,8 +40,7 @@ Wenqiang Bo
 Completed 11/9: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/a30b147e5752624138c3819881359b1fa2977564)    
 
 [Login and Style](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/Site)
-
-Largely integrated UI into Login
-Will Morrison
-Completed 11/10 [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-
-Project/commit/89db2c69d973289d33c04c3d3bdd5c01cfd9347d) 
+ Largely integrated UI into Login
+ Will Morrison
+ Completed 11/10 [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-
+ Project/commit/89db2c69d973289d33c04c3d3bdd5c01cfd9347d) 
