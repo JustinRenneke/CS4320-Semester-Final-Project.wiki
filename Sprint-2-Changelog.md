@@ -10,6 +10,6 @@ links to our sql queries go here
 [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)  
 [Use Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)       
 
-##Testing Doc updated
-[Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios) 
-Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.
+##Testing Doc updated  
+[Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios)  
+Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.  
