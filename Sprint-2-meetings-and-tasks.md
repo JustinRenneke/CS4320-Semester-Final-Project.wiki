@@ -29,7 +29,7 @@ In addition, Jakob is integrating the EC2 VM with the Git Repo so anything uploa
 ###**Task Completion Tracking and GitHub Hashes**  
 [SQL statements](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/tree/master/DML):  
 Justin Renneke  
-Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1357ac1ca10fe1ef95102016d2222476364efdb5)
+Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1357ac1ca10fe1ef95102016d2222476364efdb5)  
 Scott Wolcott [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e793f76a07e7e8a9b2e7e8c23543aee141511126)
 
 [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
