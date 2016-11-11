@@ -35,7 +35,7 @@ Completed 11/10: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-
 [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
 [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
 [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)  
-[Use Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)       
+[User Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)       
 Wenqiang Bo  
 Completed 11/9: [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/a30b147e5752624138c3819881359b1fa2977564)   
 
