@@ -1,10 +1,10 @@
 # Sprint 2
 
 ## Database
-links to our sql queries go here
-[Create Manifest](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateManifest.php)
-[Create SNC](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateSNC.php)
-[Delete User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/DeleteUser.php)
+links to our sql queries go here  
+[Create Manifest](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateManifest.php)  
+[Create SNC](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateSNC.php)  
+[Delete User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/DeleteUser.php)  
 
 ## User Interface
 [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
