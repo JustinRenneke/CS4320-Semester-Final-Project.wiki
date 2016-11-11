@@ -17,7 +17,7 @@ Justin will write the statements for Create Manifest, Create SNC, and Delete Use
 Scott will write the statements for Update User Info, Update Person, Create user, and Create person.  
 
 3. Stub-calls for all interactive elements of UI  
-Scott is doing this.  
+Matt is doing this.  
 4. Begin UI elements  
 Will is doing this and helping to integrate the new pages into the overall website structure.
 5. Management of users / roles (User Accounts)  	
