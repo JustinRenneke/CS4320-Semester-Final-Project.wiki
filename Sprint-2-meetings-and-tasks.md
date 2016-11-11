@@ -44,4 +44,10 @@ Largely integrated UI into Login
 Will Morrison 
 
 Completed 11/10 [GitHub Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-
-Project/commit/89db2c69d973289d33c04c3d3bdd5c01cfd9347d)   
+Project/commit/89db2c69d973289d33c04c3d3bdd5c01cfd9347d)  
+
+[addDataset](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/addDataset.php)  
+[contribute](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
+[browseManifests](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/browseManifests.php)  
+Matt Sommer  
+Completed 11/11: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/ad0e07175aebd19e39fb77b27ccb9637b84cb943)  
