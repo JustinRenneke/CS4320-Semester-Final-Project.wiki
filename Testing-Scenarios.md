@@ -23,21 +23,25 @@ The testing of single methods or functions during the coding process to validate
 2. Login()  
 *Login with good info should flag the user as logged in and create the corresponding session variable  
   *Login with bad info should initiate a notification of rejected login  
-*Failure cases:* username and password/password hash that aren't in database are allowed to log in; good username/password are not logged in; user gets logged in but has incorrect permission level
+**Failure cases:** username and password/password hash that aren't in database are allowed to log in; good username/password are not logged in; user gets logged in but has incorrect permission level
 3. CreateNewUser()  
   *Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
   *Ensure that new user information is input into proper database fields  
   *Verify username matches password in database  
+**Failure cases:** username is too long(>64 characters); sql insert statement is executed to create a new user in the database, but a select statement attempting to return matching info fails to find it; a search of the database fails to find a matching username and password pair
 4. DeleteUser()  
   *Ensure invalid parameters are handled correctly (i.e. user not in database, etc)  
   *Search database for user after execution to ensure user information is deleted  
+**Failure cases:** an attempt is made to delete a user and that user cannot be found in the database, but the function indicates a successful deletion anyway; a database search for a user that should have been deleted returns the user's info indicating the user wasn't actually deleted
 5. UploadDataSet()  
   *Bad datasets or bad links to datasets should be rejected  
   *Check database to ensure dataset is correctly inserted into proper database field  
+**Failure cases:** A dataset of size 0; a non-functional link to a dataset; A dataset that has supposedly been inserted into the database cannot be found there with a search of the database
 5. GenerateUploadManifest()  
   *If a manifest is to be uploaded, ensure invalid file types are not accepted.  
   *If a manifest is to be generated, ensure function checks that all required data is input before creating the manifest.  
   *Verify that the generated manifest returned by function is valid.  
+**Failure cases:** A user tries to upload a non-JSON type file; required field of manifest is left blank; generated manifest does not include all fields from form
 6. List to be expanded as development continues...
 
 
@@ -55,6 +59,7 @@ Periodic testing done whenever changes have been made to the system to validate 
 
 
 ###**Integration Testing:** 
+**When to perform: **Before the end of each sprint.
 Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.  
 1. All links within the application should go to the correct page.  
 2. Anytime the application is given functionality to interact with the database, the integration of these components should be tested. Correctness of update, insert, delete, etc into the database should be verified and the proper display of any information retrieved from the database should be verified.  
