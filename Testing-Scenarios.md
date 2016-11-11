@@ -21,8 +21,8 @@ The testing of single methods or functions during the coding process to validate
 1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
 **Failure cases:** An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result.
 2. Login()  
-*Login with good info should flag the user as logged in and create the corresponding session variable  
-  *Login with bad info should initiate a notification of rejected login  
+ Login with good info should flag the user as logged in and create the corresponding session variable  
+ Login with bad info should initiate a notification of rejected login  
 **Failure cases:** username and password/password hash that aren't in database are allowed to log in; good username/password are not logged in; user gets logged in but has incorrect permission level
 3. CreateNewUser()  
   *Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
