@@ -11,7 +11,7 @@ Created SQL queries necessary for performing primary tasks. These queries are em
 [Delete User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/DeleteUser.php)  
 
 ### User Interface
-Created 
+Created interactive UI elements in php with stub calls.  
 Create [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
 Create [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
 Create [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
