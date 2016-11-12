@@ -1,19 +1,19 @@
-#***Download-Info***
+## ***Download-Info***
 Primary Author: Will Morrison  
 Secondary Reviewer: Justin Renneke
 
-## Description
+### Description
 When a user has found a dataset or SNC files they are interested in, they can opt to download it
 onto their local machine. They can choose to download just the dataset or the SNC files with the
 dataset.
 
-##Primary Actors:
+### Primary Actors:
 1. Researcher
 2. Students
 3. Data scientists
 4. System admins  
 
-##Functional:
+### Functional:
 1. Able to validate the users.
 2. Able to browse/search manifest.
 3. Each selected dataset has the option to choose between download the dataset or the SNC files with the dataset
@@ -25,7 +25,7 @@ dataset.
 9. Provide alternative download methods
 10. Able to select one dataset. 
 
-##Non-Functional:
+### Non-Functional:
 1. Use hash value to check the integrity of the datasets before. If the current hash value of the dataset is different from the last correct modifying/uploading hash record, then system gives a warning.
 2. Use hash value to check the integrity of the downloaded datasets. If the hash value is different from the hash value of the same datasets on the server, then system gives a warning.
 3. If multiple datasets are selected for downloading, these datasets will be downloaded as one Zip file.
@@ -33,10 +33,10 @@ dataset.
 5. Able to select multiple datasets.
 
 
-##User Requirements:
+### User Requirements:
 1. Allow users to download dataset and SNC from server.
 
-##System Requirements:	
+### System Requirements:	
 1. Internet/Network Connection  
   * A strong network connection with an enough bandwidth to handle the traffic of a reasonable number of users upload or download at the same time.
   * A backup internet connection in case the primary connection is down.
