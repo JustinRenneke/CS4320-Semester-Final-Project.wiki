@@ -1,12 +1,17 @@
 # Sprint 2
 
 ### Database
-links to our sql queries go here  
+Created SQL queries necessary for performing primary tasks. These queries are embedded in PHP pseudocode in preparation for implementation in Sprint 3
+[Update User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/UpdateUser.php)
+[Update Person](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/UpdatePerson.php)
+[Create User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateUser.php)
+[Create Person](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreatePerson.php) 
 [Create Manifest](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateManifest.php)  
 [Create SNC](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateSNC.php)  
 [Delete User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/DeleteUser.php)  
 
 ### User Interface
+Created 
 Create [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
 Create [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
 Create [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
