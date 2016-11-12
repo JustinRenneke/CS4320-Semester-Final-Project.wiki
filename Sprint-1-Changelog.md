@@ -3,6 +3,7 @@
 ### General  
 * Set up deployment environment
   * Server hosted through Amazon Web Services
+  * Placeholder site set up http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/
   * Database implemented with mySQL
 * Git repo created on github
   * documentation in [github wiki](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki)  
