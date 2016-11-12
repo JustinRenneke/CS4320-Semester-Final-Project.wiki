@@ -2,6 +2,7 @@
 
 ### Database
 Created SQL queries necessary for performing primary tasks. These queries are embedded in PHP pseudocode in preparation for implementation in Sprint 3  
+
 * [Update User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/UpdateUser.php)
 * [Update Person](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/UpdatePerson.php)
 * [Create User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateUser.php)
