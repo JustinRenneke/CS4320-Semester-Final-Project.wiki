@@ -8,7 +8,7 @@
   * documentation in github wiki  
 
 ### Database
-1. Database created [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/d43a98f524a19d794157bd2393b624a94f4206ea)
+* [Script](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/dbinit.sql) created to initialize database with all tables
 * Popul
 [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios):  
 Justin Renneke  
