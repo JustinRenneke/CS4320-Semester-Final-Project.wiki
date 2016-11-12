@@ -1,8 +1,8 @@
-##Testing
+# Testing
 Primary Author: Justin Renneke
 
 
-###**User Acceptance Test Scenarios:**
+## **User Acceptance Test Scenarios:**
 User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.  
 1. Test the outlined use cases by providing the end user a list of the use cases and any objects required to complete the tasks (for example, access to a data set for the Upload Data Set use case). 
 2. This testing environment should emulate real world usage conditions.  
@@ -16,7 +16,7 @@ User acceptance testing is done by the end user to ensure all desired functional
   5. Search on Manifest
   6. Upload Data Set 
 
-###**Unit Test Scenarios:** 
+## **Unit Test Scenarios:** 
 The testing of single methods or functions during the coding process to validate functionality.  
 1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
 **Failure cases:** An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result.  
@@ -45,7 +45,7 @@ The testing of single methods or functions during the coding process to validate
 7. List to be expanded as development continues...
 
 
-###**Regression Testing:** 
+## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
 1. Ensure login still works as expected  
 2. Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL  
@@ -58,7 +58,7 @@ Periodic testing done whenever changes have been made to the system to validate 
 5. Ensure database integrity
 
 
-###**Integration Testing:** 
+## **Integration Testing:** 
 Test interaction between different units of the system that must communicate with each other. Make sure these components are interacting correctly.  
 **When to perform:** Before the end of each sprint.  
 1. All links within the application should go to the correct page.  
@@ -67,7 +67,7 @@ Test interaction between different units of the system that must communicate wit
 4. Anytime information is passed between web pages, it should be verified that this information is correctly received and displayed.  
 
 
-###**Verification vs Validation:**
+## **Verification vs Validation:**
 Verification answers the question, ‘Are we building the system in the correct way according to the requirements and design specifications?’ Is the system well-engineered and error free? This is done with unit testing, integration testing, and regression testing.
 
 
