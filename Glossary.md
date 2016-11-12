@@ -1,4 +1,4 @@
-#Glossary:
+# Glossary
 **OCDX:**  
 Open Community Data Exchange. A community that supports an open
 standard for describing data about online communities, as well as the
