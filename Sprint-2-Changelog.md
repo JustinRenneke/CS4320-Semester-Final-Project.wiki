@@ -1,12 +1,12 @@
 # Sprint 2
 
-## Database
+### Database
 links to our sql queries go here  
 [Create Manifest](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateManifest.php)  
 [Create SNC](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/CreateSNC.php)  
 [Delete User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/DML/DeleteUser.php)  
 
-## User Interface
+### User Interface
 Create [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
 Create [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
 Create [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
@@ -17,6 +17,6 @@ Changed [contribute](https://github.com/JustinRenneke/CS4320-Semester-Final-Proj
 Renamed  index 2 to [browseManifests](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/browseManifests.php) and added stubs  
 
 
-##Testing Doc updated  
+### Testing Doc updated  
 [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios)  
 Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.  
