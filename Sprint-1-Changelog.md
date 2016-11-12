@@ -5,7 +5,7 @@
   * Server hosted through Amazon Web Services
   * Database implemented with mySQL
 * Git repo created on github
-  * documentation in github wiki  
+  * documentation in [github wiki](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki)  
 
 ### Database
 * [ERD](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/ERD-and-Table-List) finalized
