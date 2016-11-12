@@ -14,16 +14,16 @@ Created SQL queries necessary for performing primary tasks. These queries are em
 ### User Interface  
 Created interactive UI elements in php with stub calls.
     
-* Created [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)  
-* Created [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)  
-* Created [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)  
-* Created [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)  
-* Created [User Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)  
-* Changed [addDataset](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/addDataset.php) from .html to .php and added stubs  
-* Changed [contribute](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php) from .html to .php and added stubs  
-* Renamed  index 2 to [browseManifests](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/browseManifests.php) and added stubs  
+* Created [Login Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/login.php)
+* Created [Logout Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/logout.php)
+* Created [Interface Page for Student/Scientist/Researcher](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/index.php)
+* Created [Interface Page for Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/index.php)
+* Created [User Management Page For Admin](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)
+* Changed [addDataset](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/addDataset.php) from .html to .php and added stubs
+* Changed [contribute](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php) from .html to .php and added stubs
+* Renamed  index 2 to [browseManifests](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/browseManifests.php) and added stubs
 
 
 ### Testing Doc updated  
-* All [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios) outlined  
-* Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.  
+* All [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios) outlined
+* Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.
