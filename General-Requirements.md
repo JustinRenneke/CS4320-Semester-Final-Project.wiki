@@ -1,13 +1,13 @@
-#General Requirements
+# General Requirements
 Compiled and Edited by Scott Wolcott
-##Primary Actors
+## Primary Actors
 For a search on manifest operation, the following users have been identified:  
  1. Researchers
  1. Students
  1. Data scientists
  1. System Admins
 
-##Functional Requirements
+## Functional Requirements
 1. General security features, including:
   * User credentials validated via API to external login system.
   * Rate limiting on uploads and downloads
@@ -32,7 +32,7 @@ For a search on manifest operation, the following users have been identified:
   * Able to check the integrity of the downloaded datasets
   * Able to download selected datasets and allow user to choose the save location
 
-##Non-Functional Requirements
+## Non-Functional Requirements
 1. Redirect to login page if user validation fails
 1. The system will be built using a mixture of HTML, MySQL, and PHP and/or JavaScript because that is what the team is familiar with, and will be constrained by the capabilities of those technologies.
 1. Use hash value to check the integrity of the datasets before. If the current hash value of the dataset is different from the last correct modifying/uploading hash record, then system gives a warning.
@@ -45,14 +45,14 @@ For a search on manifest operation, the following users have been identified:
 3. The system records the date and time added for each file uploaded
 1. If the user does not have a complete manifest, then the system will display an error and no files will be generated/uploaded.
 
-##User Requirements:
+## User Requirements:
 * A user requires the ability to search the repository for datasets and corresponding SNC files using keywords.
 * Allow users to download dataset and SNC from server.
 * Ability for user to upload files to an existing dataset by searching datasets with SHA1 code
 Assuming completion of the Upload Data Set function, the user would be required to click the "Create Manifest" or "Upload Manifest" button on screen. This will produce either a file explorer, or various text areas, wherein the user will input the required information. Being either a manifest file to upload or completed text areas that will be compiled and saved as a manifest file.
 * Allow users to upload/link datasets to the server for sharing.
 
-##System Requirements:
+## System Requirements:
 1. The system will require a backup power supply in case of power failure. This is assumed to be in place if using a cloud service.
 2. Website
   * A simple, straightforward interface for Researcher, students, data scientist and system admin.
