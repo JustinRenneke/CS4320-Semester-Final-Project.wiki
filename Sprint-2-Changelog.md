@@ -24,6 +24,9 @@ Created interactive UI elements in php with stub calls.
 * Renamed  index 2 to [browseManifests](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/browseManifests.php) and added stubs
 
 
-### Testing Doc updated  
+### Testing  
 * All [Testing Scenarios](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Testing-Scenarios) outlined
 * Added recommended changes from Sprint 1 feedback: unit test failure cases and when to perform integration testing.
+
+### Documentation
+* Sprint 1 documentation included (see Sprint 1 section)
