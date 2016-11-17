@@ -1,8 +1,14 @@
-###Sprint 3 Kickoff Meeting
+##Sprint 3 Kickoff Meeting
 
-###Sprint 3 Task Lists
+##Sprint 3 Task Lists
 
-###Sprint 3 Task Completions
+####Testing
+######Assigned to: Justin
+- Update and expand on previous testing document for Sprint 3
+- Expand unit tests to make them comprehensive for what we are currently developing
+- Make sure to cover as many edge cases as we can think of
+
+##Sprint 3 Task Completions
 
 [Create User UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createUser.html) 
 
