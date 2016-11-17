@@ -6,7 +6,6 @@ Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 
 
 [Update of Testing Strategy]()  
-
 Justin Renneke  
 
 For Changelog:  
