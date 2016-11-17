@@ -2,6 +2,12 @@
 
 ##Sprint 3 Task Lists
 
+####Website
+- Overall site integration (links between pages)
+- Finish fleshing out access levels
+- Add a Create User page
+- Add a Create Manifest page
+
 ####Testing
 - Update and expand on previous testing document for Sprint 3
 - Expand unit tests to make them comprehensive for what we are currently developing
