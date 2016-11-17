@@ -4,14 +4,20 @@
 
 ####Website
 - Overall site integration (links between pages)
-- Finish fleshing out access levels
+- Finish fleshing out user access levels
 - Add a Create User page
 - Add a Create Manifest page
+
+####Temporal Logic
+- A diagram of web page flow
 
 ####Testing
 - Update and expand on previous testing document for Sprint 3
 - Expand unit tests to make them comprehensive for what we are currently developing
 - Make sure to cover as many edge cases as we can think of
+
+####Documentation
+- Note that we are not doing data visualizations
 
 ##Sprint 3 Task Completions
 
