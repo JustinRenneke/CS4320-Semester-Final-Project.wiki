@@ -1,3 +1,8 @@
+###Sprint 3 Kickoff Meeting
+
+###Sprint 3 Task Lists
+
+###Sprint 3 Task Completions
 
 [Create User UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createUser.html) 
 
