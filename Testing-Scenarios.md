@@ -1,6 +1,8 @@
 # Testing
 Primary Author: Justin Renneke
 
+##**General Testing Strategy**  
+We have explored a few different testing frameworks and UIs including JUnit based JWebUnit and Selenium front end web application testing but decided setting these things up would be more effort than it was worth for a project of this size and scope. Instead, we plan to test in a systematic way by hand and according to the tests outlined in this list. Unit tests will be done during development as each function is implemented to ensure correct implementation and integration. Integration testing will be done at least before the end of each sprint and anytime a change is made to a database or a page linked to other pages is added to the site. Regression testing will be done at the end of each sprint. User acceptance testing will be done near the end of development before ‘shipment/submission’ of the final product.
 
 ## **User Acceptance Test Scenarios:**
 User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.  
@@ -19,11 +21,11 @@ User acceptance testing is done by the end user to ensure all desired functional
 ## **Unit Test Scenarios:** 
 The testing of single methods or functions during the coding process to validate functionality.  
 #####1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
- A foreign key reference might have been handled incorrectly leading to improper association of related tables
+ A foreign key reference might have been handled incorrectly leading to improper association of related tables  
 **Failure cases:**   
 -An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result  
 -Referencing a foreign key relationship returns the incorrect result
-2. Login()  
+#####2. Login(username, password)  
  Login with good info should flag the user as logged in and create the corresponding session variable with the correct access level  
   -Good info is constituted by a username and password/password hash registered in the database  
   -Bad info includes the following combinations: Good username/Bad password; Bad username/Good password; Bad username/Bad password  
@@ -34,34 +36,65 @@ The testing of single methods or functions during the coding process to validate
 -Good username/password are not logged in  
 -User gets logged in but has incorrect permission level  
 -Logged in user navigates to another page but is not recognized as logged in because the session variable wasn’t set correctly  
-3. CreateNewUser()  
+#####3. CreateNewUser(username, email, first name, last name, phone)  
   Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
   Ensure that new user information is input into proper database fields  
   Verify username matches password in database  
 **Failure cases:**  
--Username is too long(>255 characters)  
--Email is too long(>255 characters)  
--First name is too long(>255 characters)  
--Last name is too long(>255 characters)  
+-Username is too long(>255 characters) or null  
+-Email is too long(>255 characters) or null  
+-First name is too long(>255 characters)
+-Last name is too long(>255 characters) or null  
 -Phone is too long(>255 characters)  
 -SQL insert statement is executed to create a new user in the database, but a select statement attempting to return matching info fails to find it  
 -A search of the database fails to find a matching username and password pair  
-4. DeleteUser()  
-  Ensure invalid parameters are handled correctly (i.e. user not in database, etc)  
+#####4. DeleteUser(username)  
+  Ensure invalid parameters are handled correctly  
+  If the user to be deleted was not found in the database, the user should be notified of this
   Search database for user after execution to ensure user information is deleted  
-**Failure cases:** an attempt is made to delete a user and that user cannot be found in the database, but the function indicates a successful deletion anyway; a database search for a user that should have been deleted returns the user's info indicating the user wasn't actually deleted  
-5. UploadDataSet()  
+**Failure cases:**  
+-Username >255 characters or 0 characters
+-The attempted deletion of a username known to not exist in the database does not return notification indicating user was not found  
+-An attempt is made to delete a user and that user cannot be found in the database, but the function indicates a successful deletion anyway  
+-A database search for a user that should have been deleted returns the user's info indicating the user wasn't actually deleted  
+#####5. UploadDataSet(Dataset url)  
   Bad datasets or bad links to datasets should be rejected  
   Check database to ensure dataset is correctly inserted into proper database field  
-  
-**Failure cases:** A dataset of size 0; a non-functional link to a dataset; A dataset that has supposedly been inserted into the database cannot be found there with a search of the database  
-6. GenerateUploadManifest()  
-  If a manifest is to be uploaded, ensure invalid file types are not accepted.  
-  If a manifest is to be generated, ensure function checks that all required data is input before creating the manifest.  
-  Verify that the generated manifest returned by function is valid.  
-**Failure cases:** A user tries to upload a non-JSON type file; required field of manifest is left blank; generated manifest does not include all fields from form  
-7. List to be expanded as development continues...
-
+**Failure cases:**  
+-A dataset of size 0  
+-A non-functional link to a dataset  
+-A dataset that has supposedly been inserted into the database cannot be found there with a search of the database  
+#####6. CreateManifest(StandardVersions, FirstName, LastName, UploadData, UploadComment, UploadTitle, DsTitle, DaTimeInterval, RetrievedTimeInterval, DaDateCreated, DataSet)  
+Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
+Ensure invalid parameters are handled correctly (things such as a string being too long, etc)
+Verify that the generated manifest returned by function is valid.  
+**Failure cases:**  
+-Missing NON NULL variables (FirstName, LastName, UploadDate, Dataset)  
+-StandardVersions >255 characters  
+-FirstName > 255 characters or null  
+-LastName >255 characters or null  
+-UploadDate not datetime format or null  
+-UploadComment > 1000 characters  
+-UploadTitle > 1000 characters  
+-DsTitle >1000 characters  
+-DsTimeInterval > 255 characters  
+-RetrievedTimeInterval > 255 characters  
+-DsDateCreated not datetime format
+-Examination of a generated manifest JSON file does not include all data or holds inaccurate data  
+#####7.UploadManifest(FirstName, LastName, UploadComment, UploadTitle, UploadDate, DataSet, JSONFile)    
+Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
+Ensure invalid file types are not accepted.  
+**Failure cases:**  
+-Missing NON NULL variables (FirstName, LastName, UploadDate, Dataset)  
+-A user tries to upload a non-JSON type file  
+#####8.CreateSNC(FirstName, LastName, DateCreated, FileName)  
+Ensure all database NON NULL parameters are provided and other parameters are valid (i.e. FileName not too long, etc)  
+Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc table  
+**Failure cases:**  
+-Missing NON NULL variables FirstName, LastName, or DateCreated
+-Filename >255 characters
+-DateCreated not of type datetime
+-Database query based on manifest foreign key relation doesn’t return the appropriate SNC
 
 ## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
