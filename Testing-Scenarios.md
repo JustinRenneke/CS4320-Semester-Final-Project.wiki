@@ -96,7 +96,9 @@ Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc 
 -Missing NON NULL variables FirstName, LastName, or DateCreated  
 -Filename >255 characters  
 -DateCreated not of type datetime  
--Database query based on manifest foreign key relation doesn’t return the appropriate SNC  
+-Database query based on manifest foreign key relation doesn’t return the appropriate SNC 
+
+#####9. To be expanded as more features are implemented in future sprints... 
 
 ## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
