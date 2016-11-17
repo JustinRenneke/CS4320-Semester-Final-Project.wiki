@@ -3,7 +3,6 @@
 ##Sprint 3 Task Lists
 
 ####Testing
-######Assigned to: Justin
 - Update and expand on previous testing document for Sprint 3
 - Expand unit tests to make them comprehensive for what we are currently developing
 - Make sure to cover as many edge cases as we can think of
