@@ -84,9 +84,11 @@ Verify that the generated manifest returned by function is valid.
 #####7.UploadManifest(FirstName, LastName, UploadComment, UploadTitle, UploadDate, DataSet, JSONFile)    
 Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
 Ensure invalid file types are not accepted.  
+A file of size 0 should be rejected.
 **Failure cases:**  
 -Missing NON NULL variables (FirstName, LastName, UploadDate, Dataset)  
 -A user tries to upload a non-JSON type file  
+-A user tries to upload a file of size 0  
 #####8.CreateSNC(FirstName, LastName, DateCreated, FileName)  
 Ensure all database NON NULL parameters are provided and other parameters are valid (i.e. FileName not too long, etc)  
 Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc table  
