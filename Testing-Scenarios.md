@@ -29,7 +29,7 @@ The testing of single methods or functions during the coding process to validate
  Login with good info should flag the user as logged in and create the corresponding session variable with the correct access level  
   -Good info is constituted by a username and password/password hash registered in the database  
   -Bad info includes the following combinations: Good username/Bad password; Bad username/Good password; Bad username/Bad password  
- Login in should flag a user as logged in in a session variable so logged in status persists throughout the website
+ Login should flag a user as logged in in a session variable so logged in status persists throughout the website  
  Login with bad info should initiate a notification of rejected login  
 **Failure cases:**  
 -Username and password/password hash that aren't in database are allowed to log in  
