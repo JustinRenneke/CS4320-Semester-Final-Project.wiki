@@ -43,17 +43,17 @@ The testing of single methods or functions during the coding process to validate
 **Failure cases:**  
 -Username is too long(>255 characters) or null  
 -Email is too long(>255 characters) or null  
--First name is too long(>255 characters)
+-First name is too long(>255 characters)  
 -Last name is too long(>255 characters) or null  
 -Phone is too long(>255 characters)  
 -SQL insert statement is executed to create a new user in the database, but a select statement attempting to return matching info fails to find it  
 -A search of the database fails to find a matching username and password pair  
 #####4. DeleteUser(username)  
   Ensure invalid parameters are handled correctly  
-  If the user to be deleted was not found in the database, the user should be notified of this
+  If the user to be deleted was not found in the database, the user should be notified of this  
   Search database for user after execution to ensure user information is deleted  
 **Failure cases:**  
--Username >255 characters or 0 characters
+-Username >255 characters or 0 characters  
 -The attempted deletion of a username known to not exist in the database does not return notification indicating user was not found  
 -An attempt is made to delete a user and that user cannot be found in the database, but the function indicates a successful deletion anyway  
 -A database search for a user that should have been deleted returns the user's info indicating the user wasn't actually deleted  
@@ -66,7 +66,7 @@ The testing of single methods or functions during the coding process to validate
 -A dataset that has supposedly been inserted into the database cannot be found there with a search of the database  
 #####6. CreateManifest(StandardVersions, FirstName, LastName, UploadData, UploadComment, UploadTitle, DsTitle, DaTimeInterval, RetrievedTimeInterval, DaDateCreated, DataSet)  
 Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
-Ensure invalid parameters are handled correctly (things such as a string being too long, etc)
+Ensure invalid parameters are handled correctly (things such as a string being too long, etc)  
 Verify that the generated manifest returned by function is valid.  
 **Failure cases:**  
 -Missing NON NULL variables (FirstName, LastName, UploadDate, Dataset)  
@@ -79,12 +79,12 @@ Verify that the generated manifest returned by function is valid.
 -DsTitle >1000 characters  
 -DsTimeInterval > 255 characters  
 -RetrievedTimeInterval > 255 characters  
--DsDateCreated not datetime format
+-DsDateCreated not datetime format  
 -Examination of a generated manifest JSON file does not include all data or holds inaccurate data  
 #####7.UploadManifest(FirstName, LastName, UploadComment, UploadTitle, UploadDate, DataSet, JSONFile)    
 Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
 Ensure invalid file types are not accepted.  
-A file of size 0 should be rejected.
+A file of size 0 should be rejected.  
 **Failure cases:**  
 -Missing NON NULL variables (FirstName, LastName, UploadDate, Dataset)  
 -A user tries to upload a non-JSON type file  
