@@ -17,6 +17,7 @@
 - Make sure to cover as many edge cases as we can think of
 
 ####Documentation
+- Draft Structure of User Documentation
 - Note that we are not doing data visualizations
 
 ##Sprint 3 Task Completions
