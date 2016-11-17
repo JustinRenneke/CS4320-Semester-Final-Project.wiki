@@ -91,10 +91,10 @@ Ensure invalid file types are not accepted.
 Ensure all database NON NULL parameters are provided and other parameters are valid (i.e. FileName not too long, etc)  
 Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc table  
 **Failure cases:**  
--Missing NON NULL variables FirstName, LastName, or DateCreated
--Filename >255 characters
--DateCreated not of type datetime
--Database query based on manifest foreign key relation doesn’t return the appropriate SNC
+-Missing NON NULL variables FirstName, LastName, or DateCreated  
+-Filename >255 characters  
+-DateCreated not of type datetime  
+-Database query based on manifest foreign key relation doesn’t return the appropriate SNC  
 
 ## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
