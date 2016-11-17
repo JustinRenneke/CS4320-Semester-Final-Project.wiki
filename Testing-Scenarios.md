@@ -18,7 +18,7 @@ User acceptance testing is done by the end user to ensure all desired functional
 
 ## **Unit Test Scenarios:** 
 The testing of single methods or functions during the coding process to validate functionality.  
-1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
+#####1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
  A foreign key reference might have been handled incorrectly leading to improper association of related tables
 **Failure cases:**   
 -An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result  
