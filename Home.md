@@ -14,6 +14,6 @@ This project is hosted at: http://ec2-54-148-51-183.us-west-2.compute.amazonaws.
 * [Sprint 1](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1)
 * [Sprint 2 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-meetings-and-tasks)
 * [Sprint 2 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-Changelog)
-* [Sprint 3 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-3-Meetings-and-Tasks)
+* [Sprint 3 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks)
 * [Sprint 3 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Changelog)
 * [Sprint 4](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-4)
