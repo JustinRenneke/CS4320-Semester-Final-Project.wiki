@@ -19,16 +19,33 @@ User acceptance testing is done by the end user to ensure all desired functional
 ## **Unit Test Scenarios:** 
 The testing of single methods or functions during the coding process to validate functionality.  
 1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
-**Failure cases:** An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result.  
+ A foreign key reference might have been handled incorrectly leading to improper association of related tables
+**Failure cases:**   
+-An insert, update, or delete statement is executed but a follow-up select statement does not return the expected result  
+-Referencing a foreign key relationship returns the incorrect result
 2. Login()  
- Login with good info should flag the user as logged in and create the corresponding session variable  
+ Login with good info should flag the user as logged in and create the corresponding session variable with the correct access level  
+  -Good info is constituted by a username and password/password hash registered in the database  
+  -Bad info includes the following combinations: Good username/Bad password; Bad username/Good password; Bad username/Bad password  
+ Login in should flag a user as logged in in a session variable so logged in status persists throughout the website
  Login with bad info should initiate a notification of rejected login  
-**Failure cases:** username and password/password hash that aren't in database are allowed to log in; good username/password are not logged in; user gets logged in but has incorrect permission level  
+**Failure cases:**  
+-Username and password/password hash that aren't in database are allowed to log in  
+-Good username/password are not logged in  
+-User gets logged in but has incorrect permission level  
+-Logged in user navigates to another page but is not recognized as logged in because the session variable wasn’t set correctly  
 3. CreateNewUser()  
   Ensure invalid parameters are handled correctly (i.e. things such as username too long, etc)  
   Ensure that new user information is input into proper database fields  
   Verify username matches password in database  
-**Failure cases:** username is too long(>64 characters); sql insert statement is executed to create a new user in the database, but a select statement attempting to return matching info fails to find it; a search of the database fails to find a matching username and password pair  
+**Failure cases:**  
+-Username is too long(>255 characters)  
+-Email is too long(>255 characters)  
+-First name is too long(>255 characters)  
+-Last name is too long(>255 characters)  
+-Phone is too long(>255 characters)  
+-SQL insert statement is executed to create a new user in the database, but a select statement attempting to return matching info fails to find it  
+-A search of the database fails to find a matching username and password pair  
 4. DeleteUser()  
   Ensure invalid parameters are handled correctly (i.e. user not in database, etc)  
   Search database for user after execution to ensure user information is deleted  
@@ -36,6 +53,7 @@ The testing of single methods or functions during the coding process to validate
 5. UploadDataSet()  
   Bad datasets or bad links to datasets should be rejected  
   Check database to ensure dataset is correctly inserted into proper database field  
+  
 **Failure cases:** A dataset of size 0; a non-functional link to a dataset; A dataset that has supposedly been inserted into the database cannot be found there with a search of the database  
 6. GenerateUploadManifest()  
   If a manifest is to be uploaded, ensure invalid file types are not accepted.  
@@ -48,7 +66,7 @@ The testing of single methods or functions during the coding process to validate
 ## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
 1. Ensure login still works as expected  
-2. Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL  
+2. Ensure non-authorized user can’t access any restricted pages by going directly to the corresponding URL via the navigation bar  
 3. Test all links to ensure they lead to the correct URL  
   *Ensure all pages led to by these links load correctly  
 4. Test all Forms  
