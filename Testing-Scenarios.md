@@ -64,7 +64,7 @@ The testing of single methods or functions during the coding process to validate
 -A dataset of size 0  
 -A non-functional link to a dataset  
 -A dataset that has supposedly been inserted into the database cannot be found there with a search of the database  
-#####6. CreateManifest(StandardVersions, FirstName, LastName, UploadDate, UploadComment, UploadTitle, DsTitle, DaTimeInterval, RetrievedTimeInterval, DaDateCreated, DataSet)  
+#####6. CreateManifest(StandardVersions, FirstName, LastName, UploadDate, UploadComment, UploadTitle, DsTitle, DaTimeInterval, RetrievedTimeInterval, DsDateCreated, DataSet)  
 Ensure required data (database table NON NULL fields) is input before attempting to create the manifest.  
 Ensure invalid parameters are handled correctly (things such as a string being too long, etc)  
 Verify that the generated manifest returned by function is valid.  
