@@ -4,6 +4,11 @@ Primary Author: Justin Renneke
 ##**General Testing Strategy**  
 We have explored a few different testing frameworks and UIs including JUnit based JWebUnit and Selenium front end web application testing but decided setting these things up would be more effort than it was worth for a project of this size and scope. Instead, we plan to test in a systematic way by hand and according to the tests outlined in this list. Unit tests will be done during development as each function is implemented to ensure correct implementation and integration. Integration testing will be done at least before the end of each sprint and anytime a change is made to a database or a page linked to other pages is added to the site. Regression testing will be done at the end of each sprint. User acceptance testing will be done near the end of development before ‘shipment/submission’ of the final product.
 
+####**Edge Cases**
+Edge cases are cases that rarely occur, but have the potential to cause failure of the function or application if unaccounted for. Testing specifically with edge cases in mind can help us bound the behavior of our functions. This bound will help give structure to our functions by providing us a 'working window' in which we can be reasonably certain that our functions will respond the way we want based on inputs that lie between the extremes of tested edge cases. To use an example we have listed in our unit tests: a username provided by the user should have a length > 0 (otherwise it is nonsensical/useless) but <= 255 (because the database field for username is limited to max 255 characters). If we test these edge cases and our function handles them correctly by rejecting them, and our function handles a typical and correct username length correctly by accepting it then it should also handle all other cases in the normal range correctly.
+  
+Typically, edge cases are handled in relation to unit testing and we plan to try and think of as many edge cases as we can. To that end, we have updated our unit tests to include as many edge cases as we can think of at this time.  
+
 ## **User Acceptance Test Scenarios:**
 User acceptance testing is done by the end user to ensure all desired functionality is there and working the way the client actually wants it to work vs how the software developers think it should work. This is typically done as the last stage after other types of testing are complete and before shipment of the end product.  
 1. Test the outlined use cases by providing the end user a list of the use cases and any objects required to complete the tasks (for example, access to a data set for the Upload Data Set use case). 
@@ -96,9 +101,9 @@ Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc 
 -Missing NON NULL variables FirstName, LastName, or DateCreated  
 -Filename >255 characters  
 -DateCreated not of type datetime  
--Database query based on manifest foreign key relation doesn’t return the appropriate SNC 
+-Database query based on manifest foreign key relation doesn’t return the appropriate SNC
 
-#####9. To be expanded as more features are implemented in future sprints... 
+#####10. To be expanded as more features are implemented in future sprints... 
 
 ## **Regression Testing:** 
 Periodic testing done whenever changes have been made to the system to validate pre-existing functionality is still there. In other words, test everything that was already there to make sure we didn’t break anything after adding new things to the system.  
