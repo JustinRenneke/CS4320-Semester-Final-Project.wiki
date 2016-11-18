@@ -2,6 +2,7 @@
 
 #####Site Interface Updates:
 - Added browse functionality to browseManifests.php, users can now search the manifest database by name or date
+- Added a createManifest.php page to insert a new manifest into our database
   
 #####Testing Document Updates:  
 - Added a section describing general testing strategy.
