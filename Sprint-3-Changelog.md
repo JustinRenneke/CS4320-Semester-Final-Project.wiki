@@ -1,5 +1,9 @@
 ###Sprint 3 Changelog
 
+#####Login Info for Testing:
+Admin: admin@test.com test
+General user: user@test.com test
+
 #####Site Interface Updates:
 - Added browse functionality to browseManifests.php, users can now search the manifest database by name or date
 - Added a createManifest.php page to insert a new manifest into our database
@@ -11,5 +15,9 @@
 - Added more Unit Test cases
 
 #####Admin Management Interface Updates:
-- Added the ability to display all user info in the Database
-- Added the ability to Edit/Delete selected user and Create new user
+- Added the ability to display all user info in the Database.
+- Added the ability to Edit/Delete selected user and Create new user.
+
+#####Database Connection:
+- Minor fix to the database connection.
+
