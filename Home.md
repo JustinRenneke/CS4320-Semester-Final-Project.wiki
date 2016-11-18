@@ -11,7 +11,8 @@ Team Members: Wenqiang Bo, Jakob Daugherty, William Morrison, Justin Renneke, Ma
 This project is hosted at: http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/
 
 ###Sprints
-* [Sprint 1](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1)
+* [Sprint 1 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1-Meetings-and-Tasks)  
+* [Sprint 1 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1-Changelog)  
 * [Sprint 2 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-meetings-and-tasks)
 * [Sprint 2 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-Changelog)
 * [Sprint 3 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks)
