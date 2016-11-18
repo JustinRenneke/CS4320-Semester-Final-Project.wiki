@@ -8,7 +8,7 @@ The purpose of this project is to attempt to solve part of this problem by offer
 
 Team Members: Wenqiang Bo, Jakob Daugherty, William Morrison, Justin Renneke, Matt Sommer, Scott Wolcott
 
-This project is hosted at: http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/
+This project is hosted here: [OCDX Repository - Group 6](http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/CS4320-Semester-Final-Project/Site/login.php)  
 
 ###Sprints
 * [Sprint 1 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1-Meetings-and-Tasks)  
