@@ -1,5 +1,7 @@
 ###Sprint 3 Changelog
 
+#####Site Interface Updates:
+- Added browse functionality to browseManifests.php, users can now search the manifest database by name or date
   
 #####Testing Document Updates:  
 - Added a section describing general testing strategy.
