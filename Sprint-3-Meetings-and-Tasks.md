@@ -1,4 +1,8 @@
 ##Sprint 3 Kickoff Meeting
+Meeting time and place: 2 - 3:15 pm class room 11/15
+Everyone is here
+
+We talked about the feedback we received from Sprint 2 and discussed the broad strokes of what we still had to do. Then we talked through the requirements for Sprint 3 and came up with a rough plan of who wanted to do what, making sure everyone had roughly an equal amount of things to do. All of this was accomplished pretty quickly and most of the time spent in the meeting was used up with people working singly or in pairs on different aspects of the project.  
 
 ##Sprint 3 Task Lists
 
