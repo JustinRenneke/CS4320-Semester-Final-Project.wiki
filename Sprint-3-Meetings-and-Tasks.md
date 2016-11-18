@@ -43,12 +43,12 @@ Created Temporal Logic Sketch
 Completed 11/18: [Draw.io](https://drive.google.com/file/d/0B5s9dyTtAetTSmlZaDNUOXpvb0k/view?usp=sharing)
 
 Wenqiang Bo  
-[Implemented User Management Interface](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php) 
-Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/11f0395cfd99a8545f0a0d6f916de214e3974d93) 
-[Implemented Edit Existing User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/edit_user.php) 
-Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/11f0395cfd99a8545f0a0d6f916de214e3974d93) 
-[Implemented Delete Existing User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/delete_user.php) 
-Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5c79b59fb121870a74cceb9d9bed75aa1d9b4aef)
+[Implemented User Management Interface](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)  
+Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/11f0395cfd99a8545f0a0d6f916de214e3974d93)  
+[Implemented Edit Existing User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/edit_user.php)  
+Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/11f0395cfd99a8545f0a0d6f916de214e3974d93)  
+[Implemented Delete Existing User](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/delete_user.php)  
+Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5c79b59fb121870a74cceb9d9bed75aa1d9b4aef)  
 
 
   
