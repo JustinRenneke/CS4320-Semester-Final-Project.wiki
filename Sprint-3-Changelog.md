@@ -6,6 +6,7 @@ Admin: admin@test.com    test
 General user: user@test.com    test
 
 #####Site Interface Updates:
+- Greatly improved logical flow of page links across site
 - Added browse functionality to browseManifests.php, users can now search the manifest database by name or date
 - Added a createManifest.php page to insert a new manifest into our database
   
