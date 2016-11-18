@@ -35,4 +35,8 @@ Justin Renneke
 Completed 11/17 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/3be0e73f9c9caf71af7f56a34f615a406a0d52dd)  
 [Created createManifest.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createManifest.php)  
 Completed 11/17: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/03bfa59376a0702dd92976f5678adcdd17087051)  
+
+Matt Sommer  
+[Implemented Manifest Search](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/7/commits/9b318c924aa03e400c4b2f57e707138f6ac14081)  
+Completed 11/18: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/7/commits/9b318c924aa03e400c4b2f57e707138f6ac14081) 
  
