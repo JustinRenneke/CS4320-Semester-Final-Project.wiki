@@ -1,7 +1,7 @@
 ###Sprint 3 Changelog
 
 #####Login Info for Testing:
-Admin: admin@test.com test
+Admin: admin@test.com test  
 General user: user@test.com test
 
 #####Site Interface Updates:
