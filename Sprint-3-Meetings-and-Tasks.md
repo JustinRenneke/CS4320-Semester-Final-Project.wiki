@@ -20,16 +20,15 @@
 - Draft Structure of User Documentation
 - Note that we are not doing data visualizations
 
-##Sprint 3 Task Completions
-
-[Create User UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createUser.html) 
-
+##Sprint 3 Task Completions  
+  
 Will Morrison  
-Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/6f7b6ef06739c7f1f7093fb3ea2b2a03cd21cecf)
-
-
+[Create User UI](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createUser.html)  
+Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/6f7b6ef06739c7f1f7093fb3ea2b2a03cd21cecf)  
+  
+Justin Renneke  
 [Update of Testing Strategy]()  
 Completed 11/ : [Github Hash]()  
 [Created createManifest.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createManifest.php)  
 Completed 11/17: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/03bfa59376a0702dd92976f5678adcdd17087051)  
-Justin Renneke  
+ 
