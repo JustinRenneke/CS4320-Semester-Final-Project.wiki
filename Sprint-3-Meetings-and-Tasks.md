@@ -29,6 +29,7 @@ Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 
 
 [Update of Testing Strategy]()  
+Completed 11/ : [Github Hash]()
 [Created createManifest.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createManifest.php)  
 Completed 11/17: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/03bfa59376a0702dd92976f5678adcdd17087051)  
 Justin Renneke  
