@@ -33,6 +33,8 @@ Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 Justin Renneke  
 [Update of Testing Strategy](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Testing/Sprint3Testing.pdf)  
 Completed 11/17 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/3be0e73f9c9caf71af7f56a34f615a406a0d52dd)  
+Vastly improved linkage/logical flow of website  
+Completed 11/18: (https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/f123d4b6504b0acc11e3263d35d9dd8d6e618ccc)  
 [Created createManifest.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createManifest.php)  
 Completed 11/17: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/03bfa59376a0702dd92976f5678adcdd17087051)  
 
