@@ -2,8 +2,8 @@
 
 #####Login Info for Testing:
 [Final Project Site](http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/CS4320-Semester-Final-Project/Site)  
-Admin: admin@test.com test  
-General user: user@test.com test
+Admin: admin@test.com    test  
+General user: user@test.com    test
 
 #####Site Interface Updates:
 - Added browse functionality to browseManifests.php, users can now search the manifest database by name or date
