@@ -38,5 +38,6 @@ Completed 11/17: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 
 Matt Sommer  
 [Implemented Manifest Search](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/7/commits/9b318c924aa03e400c4b2f57e707138f6ac14081)  
+[Created Temporal Logic Sketch](https://drive.google.com/file/d/0B5s9dyTtAetTSmlZaDNUOXpvb0k/view?usp=sharing)  
 Completed 11/18: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/7/commits/9b318c924aa03e400c4b2f57e707138f6ac14081) 
  
