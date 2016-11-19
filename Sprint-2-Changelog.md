@@ -1,5 +1,8 @@
 # Sprint 2
 
+[Meeting Minutes and Task Assigments Here](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-Meetings-and-Tasks)
+
+
 ### Database
 Created SQL queries necessary for performing primary tasks. These queries are embedded in PHP pseudocode in preparation for implementation in Sprint 3  
 
