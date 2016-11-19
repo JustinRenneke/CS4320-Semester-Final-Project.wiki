@@ -24,3 +24,6 @@ General user: user@test.com    test
 
 #####Database Connection:
 - Minor fix to the database connection.
+
+#####Data Visualization
+* No Data Visualization has been done. 
