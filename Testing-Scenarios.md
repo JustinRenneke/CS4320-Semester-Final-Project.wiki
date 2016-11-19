@@ -101,7 +101,11 @@ Ensure SNC is tied to a manifest via foreign key relation maintained in m_x_snc 
 -Missing NON NULL variables FirstName, LastName, or DateCreated  
 -Filename >255 characters  
 -DateCreated not of type datetime  
--Database query based on manifest foreign key relation doesn’t return the appropriate SNC
+-Database query based on manifest foreign key relation doesn’t return the appropriate SNC  
+#####9.browseManifests(searchString)  
+A search that fails to find a match should notify the user  
+**Failure cases:**  
+-A search that fails to find a match doesn't notify the user  
 
 #####10. To be expanded as more features are implemented in future sprints... 
 
