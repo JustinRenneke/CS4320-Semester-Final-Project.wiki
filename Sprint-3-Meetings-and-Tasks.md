@@ -31,7 +31,7 @@ Will Morrison
 Completed 11/16: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/6f7b6ef06739c7f1f7093fb3ea2b2a03cd21cecf)  
   
 Justin Renneke  
-[Update of Testing Strategy](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Testing/Sprint3Testing.pdf)  
+[Update of Testing Strategy](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Testing/Sprint3Testing_v2.pdf)  
 Completed 11/17 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/3be0e73f9c9caf71af7f56a34f615a406a0d52dd)  
 Vastly improved linkage/logical flow of website  
 Completed 11/18: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/f123d4b6504b0acc11e3263d35d9dd8d6e618ccc)  
