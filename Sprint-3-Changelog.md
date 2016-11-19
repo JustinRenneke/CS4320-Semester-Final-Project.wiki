@@ -1,5 +1,7 @@
 ###Sprint 3 Changelog
 
+[Meeting Minutes and Task Assigments Here](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks)
+
 #####Login Info for Testing:
 [Final Project Site](http://ec2-54-148-51-183.us-west-2.compute.amazonaws.com/CS4320-Semester-Final-Project/Site)  
 Admin: admin@test.com    test  
