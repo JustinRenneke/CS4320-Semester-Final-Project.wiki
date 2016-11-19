@@ -25,5 +25,7 @@ General user: user@test.com    test
 ###Database Connection:
 - Minor fix to the database connection.
 
+###User Documentation
+* Added user documentation structure draft to the rep ([Link](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationStructureDraft.pdf))
 ###Data Visualization
 * No Data Visualization has been done. 
