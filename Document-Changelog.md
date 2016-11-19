@@ -3,8 +3,9 @@
 ## v1.3
 * Added Sprint 3 section
 * Added links to meeting minutes and task assignments for each sprint in each sprint section
-* Added testing documentation
+* Expanded testing documentation
 * Added Site Temporal Logic diagram and link to big version
+* Added File Transfer Implementation section
 
 ## v1.2
 * Added Sprint 1 section
