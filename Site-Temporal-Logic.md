@@ -1,0 +1,1 @@
+![site_temporal_logic](http://i.imgur.com/g1OW5nt.png)
