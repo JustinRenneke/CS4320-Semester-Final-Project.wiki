@@ -1,5 +1,8 @@
 # Sprint 1
 
+[Meeting Minutes and Task Assigments Here](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-1-Meetings-and-Tasks)
+
+
 ### General  
 * Set up deployment environment
   * Server hosted through Amazon Web Services
