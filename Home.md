@@ -17,4 +17,5 @@ This project is hosted here: [OCDX Repository - Group 6](http://ec2-54-148-51-18
 * [Sprint 2 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-2-Changelog)
 * [Sprint 3 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks)
 * [Sprint 3 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Changelog)
-* [Sprint 4](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-4)
+* [Sprint 4 Meetings and Tasks](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-4-Meetings-and-Tasks)  
+* [Sprint 4 Changelog](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-4-Changelog)
