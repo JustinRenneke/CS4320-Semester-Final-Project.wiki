@@ -1,1 +1,29 @@
-#
+###Sprint Meeting
+
+We did not have a specific meeting this time due to the holiday break, but we discussed things via our usual group communication channel. The only real things left to do are things that were already started in Sprint 3, plus the user documentation and deployment documentation. We need to incorporate the suggested changes from the sprint 3 feedback and we still need to get file upload and download set up and integrated into the website.
+
+
+##Sprint 4 Task Lists  
+
+####Website  
+- Incorporate feedback from Sprint 3. Specifically, UI section feedback.  
+- Get file upload and download set up and integrated.  
+- Need to add an edit manifest page.
+
+####Testing
+- Make a note on unit tests vs integration tests.
+
+####Documentation
+- Finish User Documentation.
+- Finish deployment documentation.
+
+##Sprint 4 Task Completions  
+ 
+  
+Justin Renneke  
+Incorporated UI changes from sprint3 feedback  
+Completed 11/27 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/57355b57b3fd7fe804af2ccf184666f003d940a9)  
+[Update of Testing Strategy]()  
+Completed 11/27 : [Github Hash]()  
+
+ 
