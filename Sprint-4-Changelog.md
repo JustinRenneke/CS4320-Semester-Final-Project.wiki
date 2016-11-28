@@ -1,3 +1,3 @@
 ###Site Interface Updates:
- - Incorporated suggest changes from Sprint 3 feed back. Specifically: No longer able to see logout button without ever
+ - Incorporated suggested changes from Sprint 3 feed back. Specifically: No longer able to see logout button without ever
 being logged in. Password is no longer visible when typing it in on login page. When admin logs they are now redirected to user.php instead of an empty page. Admins can now upload or search manifests.  
