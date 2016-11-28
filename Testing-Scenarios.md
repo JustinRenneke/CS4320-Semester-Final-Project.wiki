@@ -25,6 +25,7 @@ User acceptance testing is done by the end user to ensure all desired functional
 
 ## **Unit Test Scenarios:** 
 The testing of single methods or functions during the coding process to validate functionality.  
+**NOTE:** We know that unit tests are meant to be run on specific, individually coded functions. However, due to the nature of the website and the languages we are using (read: php), it is often difficult to separate out individual coded function into a self contained unit for testing. So, while many of these unit tests lean towards the integration side of things due to database interactions, we have chosen to frame our unit tests around logical cases of functionality instead. These tests are conducted by hand for similar reasons.  
 #####1. Early database establishment unit tests to verify that insert, update, and delete database actions are working correctly before continuing on to further system development.  
  A foreign key reference might have been handled incorrectly leading to improper association of related tables  
 **Failure cases:**   
