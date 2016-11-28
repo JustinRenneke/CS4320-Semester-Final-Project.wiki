@@ -23,7 +23,7 @@ We did not have a specific meeting this time due to the holiday break, but we di
 Justin Renneke  
 Incorporated UI changes from sprint3 feedback  
 Completed 11/27 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/57355b57b3fd7fe804af2ccf184666f003d940a9)  
-[Update of Testing Strategy]()  
-Completed 11/27 : [Github Hash]()  
+[Update of Testing Strategy](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Testing/Sprint4Testing.pdf)  
+Completed 11/27 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/6f2e2915722f5d77f03b44c93b9ce50ffff3128b)  
 
  
