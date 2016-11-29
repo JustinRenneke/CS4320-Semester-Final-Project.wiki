@@ -54,6 +54,7 @@ Completed 11/18:[Github Hash](https://github.com/JustinRenneke/CS4320-Semester-F
 
 Scott Wolcott  
 Worked on logic for implementing uploads and downloads using FTP, but did not complete anything.  
+Created [draft](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationStructureDraft.pdf) of overview for user documentation.
 Published the project documentation. 
   
  
