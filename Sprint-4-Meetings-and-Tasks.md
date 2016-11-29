@@ -40,5 +40,8 @@ Jakob Daugherty
 Completed first draft of [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFirstDraft.pdf)
 
 Scott Wolcott  
-Updated sql and php for manifest creation. People are now added to the database if they do not exist. [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a2854a64c12edcb72b56166c6521cdc1b260b52)
+Updated sql and php for manifest creation. People are now added to the database if they do not exist. [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a2854a64c12edcb72b56166c6521cdc1b260b52)  
+Explored alternative ways of making files go up and down. Still not completed.  
+Published Project Document. 
+
  
