@@ -1,5 +1,10 @@
 # Document Changelog
 
+## v1.4
+* Added Sprint 4 section
+* Updated [Sprint 3 Task Completion](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks#sprint-3-task-completions) to indicate User Documentation work
+* Updated File Transfer Implementation section to reflect new implementation
+
 ## v1.3
 * Added Sprint 3 section
 * Added links to meeting minutes and task assignments for each sprint in each sprint section
