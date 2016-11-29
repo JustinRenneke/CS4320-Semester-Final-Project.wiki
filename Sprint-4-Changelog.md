@@ -1,5 +1,7 @@
 # Sprint 4
 
+[Meeting Minutes and Task Assigments Here](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-4-Meetings-and-Tasks)
+
 ###Site Interface Updates:
  - Incorporated suggested changes from Sprint 3 feed back. Specifically: No longer able to see logout button without ever
 being logged in. Password is no longer visible when typing it in on login page. When admin logs they are now redirected to user.php instead of an empty page. Admins can now upload or search manifests.  
