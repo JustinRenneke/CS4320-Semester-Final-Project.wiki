@@ -48,6 +48,7 @@ Published Project Document.
 
 Wenqiang Bo
 Add Sort Function and Search Function to [User Management Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)  
-Complete 11/29 [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/36e9742cb679f99dbbe278091fd940b2fb8d0f35)  
+Complete 11/29 [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/36e9742cb679f99dbbe278091fd940b2fb8d0f35) 
+Haven't been fully tested yet.   
 
  
