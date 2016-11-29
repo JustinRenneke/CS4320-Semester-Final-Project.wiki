@@ -46,4 +46,8 @@ Updated sql and php for manifest creation. People are now added to the database 
 Explored alternative ways of making files go up and down. Still not completed.  
 Published Project Document. 
 
+Wenqiang Bo
+Add Sort Function and Search Function to [User Management Page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/admin/user.php)  
+Complete 11/29 [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/36e9742cb679f99dbbe278091fd940b2fb8d0f35)  
+
  
