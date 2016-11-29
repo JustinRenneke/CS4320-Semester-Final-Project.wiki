@@ -7,4 +7,7 @@ being logged in. Password is no longer visible when typing it in on login page. 
  - Created 'functions/download.php' to handle downloading selected manifest from 'browseManifests.php'. *Not complete, framework laid out for future implementation*    
 
 ###Testing:
-- Made a note under Unit Testing section regarding unit testing vs integration testing as per sprint 3 feedback.
+- Made a note under Unit Testing section regarding unit testing vs integration testing as per sprint 3 feedback.  
+
+### User Documentation
+* Created [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFirstDraft.pdf)
