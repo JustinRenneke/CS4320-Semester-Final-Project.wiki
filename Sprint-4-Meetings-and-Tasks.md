@@ -38,6 +38,8 @@ Completed 11/28: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 
 Jakob Daugherty  
 Completed first draft of [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFirstDraft.pdf)
+Completed 11/28 [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/8eff5f6861efd0c1c879f7c340e4fc1870879577)
+Updated [README](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/README.md) to include deployment information
 
 Scott Wolcott  
 Updated sql and php for manifest creation. People are now added to the database if they do not exist. [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a2854a64c12edcb72b56166c6521cdc1b260b52)  
