@@ -36,6 +36,9 @@ Completed 11/28 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester
 Added Download Button Functionality in browseManifests to link to download.php and cleaned up code  
 Completed 11/28: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/8/commits/49a39da575e0311716efd02941052122c3da7a3d)  
 
+Jakob Daugherty  
+Completed first draft of [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFirstDraft.pdf)
+
 Scott Wolcott  
 Updated sql and php for manifest creation. People are now added to the database if they do not exist. [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/1a2854a64c12edcb72b56166c6521cdc1b260b52)
  
