@@ -28,6 +28,13 @@ Completed 11/27 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester
 
 Will Morrison  
 Fixed up styling throughout website  
-Completed 11/28 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/edd6131f986f59a9e46862c3149678acbfae2599)
+Completed 11/28 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/edd6131f986f59a9e46862c3149678acbfae2599)  
+
+Matt Sommer  
+Started Framework for functions/download.php  
+Completed 11/28 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/8/commits/511db391b638d3dce66cd0ab8b0721f8bdad7189)  
+Added Download Button Functionality in browseManifests to link to download.php and cleaned up code  
+Completed 11/28: [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/pull/8/commits/49a39da575e0311716efd02941052122c3da7a3d)  
+
 
  
