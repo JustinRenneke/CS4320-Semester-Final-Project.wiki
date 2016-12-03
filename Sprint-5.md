@@ -1,6 +1,6 @@
 ###Final Contributions:
 
-Justin Renneke  
+**Justin Renneke**  
 [Implemented an edit manifest page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/editManifest.php)  
 Completed 12/1 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/cdd8092a23551a8a7b558726752211d85ade131f)  
 
