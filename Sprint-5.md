@@ -16,5 +16,5 @@ Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 [Implemented ability for user to download datasets on contribute.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
 Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5a8513d2c61b6bf4d6811fac957a4652e878e461)  
 
-Implemented ability for user to upload manifest json files to the server on when creating a manifest on the create manifest page and added the ability for users to download the manifest's json after searching it
+Implemented ability for user to upload manifest json files to the server on when creating a manifest on the create manifest page and added the ability for users to download the manifest's json after searching it  
 Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e42c44fa712f24dc940946b3cc6c23556a1ad6b5)  
