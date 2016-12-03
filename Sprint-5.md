@@ -1,2 +1,20 @@
 ###Final Contributions:
 
+Justin Renneke  
+[Implemented an edit manifest page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/editManifest.php)  
+Completed 12/1 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/cdd8092a23551a8a7b558726752211d85ade131f)  
+
+[Implemented uploads of Dataset files to server on Create Manifest page](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/createManifest.php)  
+Completed 12/1 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/c09303e966320596c0a10307743f201452c9481d)  
+
+[Implemented ability to upload and associate multiple datasets with a manifest on contribute.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
+Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/4522625755fc0120f57503e98805e3b937f7c1b1)  
+
+[Contribute.php now lists all datasets associated with a manifest](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
+Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/6bf176f7f5973850d828c681fc109d61aaccc382)  
+
+[Implemented ability for user to download datasets on contribute.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
+Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5a8513d2c61b6bf4d6811fac957a4652e878e461)  
+
+Implemented ability for user to upload manifest json files to the server on when creating a manifest on the create manifest page and added the ability for users to download the manifest's json after searching it
+Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e42c44fa712f24dc940946b3cc6c23556a1ad6b5)  
