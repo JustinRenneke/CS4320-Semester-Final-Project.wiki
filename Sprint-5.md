@@ -1,3 +1,15 @@
+###To do:  
+Log in and create user needs some error checking. Currently you can create a user with all empty fields and log in with that user...without inputting ANYTHING.  
+
+Add ability to upload script and config files during manifest creation.  
+Add ability to contribute script and config files to existing manifests(?).  
+
+###Stretch goals:  
+
+Name dataset files according to user input DsTitle field. Make sure to keep incremented integer at end of filepath to maintain unique path names.
+
+
+
 ###Final Contributions:
 
 **Justin Renneke**  
