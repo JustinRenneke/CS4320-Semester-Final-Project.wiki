@@ -7,7 +7,7 @@
 ###Stretch goals:  
 
 - Name dataset files according to user input DsTitle field. Make sure to keep incremented integer at end of filepath to maintain unique path names.
-
+- Ability to delete files that have been uploaded.
 
 
 ###Final Contributions:
