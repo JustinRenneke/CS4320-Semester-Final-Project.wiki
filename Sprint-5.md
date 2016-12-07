@@ -33,8 +33,10 @@ Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 
 Wenqiang Bo  
 Add the ability to encrypt password with SHA1  
-Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e403ee1bd2ff3f56a09309a708ed53742b5d1b84#diff-a7d6475ec8993b7224d6facc8cb0ead6)  
+Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e403ee1bd2ff3f56a09309a708ed53742b5d1b84#diff-a7d6475ec8993b7224d6facc8cb0ead6)  
 
 Add validation to creating new user  
+Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/f0d28c37c0966614fb27b063d251751c686e70d9#diff-a7d6475ec8993b7224d6facc8cb0ead6)  
+
 
   
