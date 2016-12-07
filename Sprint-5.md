@@ -1,7 +1,7 @@
 ###To do:  
-- Log in and create user needs some error checking. Currently you can create a user with all empty fields and log in with that user...without inputting ANYTHING.  
-- Add ability to upload script and config files during manifest creation.  
-- Add ability to contribute script and config files to existing manifests.  
+- ~~Log in and create user needs some error checking.~~  
+- ~~Add ability to upload script and config files during manifest creation.~~  
+- ~~Add ability to contribute script and config files to existing manifests.~~  
 - Deployment information.
 
 ###Stretch goals:  
@@ -28,10 +28,13 @@ Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 [Implemented ability for user to download datasets on contribute.php](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/Site/contribute.php)  
 Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/5a8513d2c61b6bf4d6811fac957a4652e878e461)  
 
-Implemented ability for user to upload manifest json files to the server on when creating a manifest on the create manifest page and added the ability for users to download the manifest's json after searching it  
-Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e42c44fa712f24dc940946b3cc6c23556a1ad6b5)
+Implemented ability for user to upload manifest json files to the server when creating a manifest on the create manifest page and added the ability for users to download the manifest's json after searching it  
+Completed 12/2 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e42c44fa712f24dc940946b3cc6c23556a1ad6b5)  
 
-Wenqiang Bo  
+Added the ability to upload Script and Config files during manifest creation and ability to contribute multiple SNC files to an existing manifest on a new page called snc.php. Reworked create manifest form.  
+Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/4d4d9cc74a7ca7cca45c3a17ac202558e8156c68)
+
+**Wenqiang Bo**  
 Add the ability to encrypt password with SHA1  
 Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/e403ee1bd2ff3f56a09309a708ed53742b5d1b84#diff-a7d6475ec8993b7224d6facc8cb0ead6)  
 
