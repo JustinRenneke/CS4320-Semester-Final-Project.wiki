@@ -43,4 +43,10 @@ Add validation to creating new user
 Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/f0d28c37c0966614fb27b063d251751c686e70d9#diff-a7d6475ec8993b7224d6facc8cb0ead6)  
 
 
+**Will Morrison**  
+UI Enhancements and clean up  
+Completed 12/11 + 12/14 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/ca51a10722f17766247d869d05e2c8c69e2a4694) 
+
+
+
   
