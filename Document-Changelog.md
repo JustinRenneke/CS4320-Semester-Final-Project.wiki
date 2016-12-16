@@ -1,5 +1,10 @@
 # Document Changelog
 
+## v1.5
+* Added Sprint 5 section
+* Revised ERD
+* Revised Table Descriptions
+
 ## v1.4
 * Added Sprint 4 section
 * Updated [Sprint 3 Task Completion](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/wiki/Sprint-3-Meetings-and-Tasks#sprint-3-task-completions) to indicate User Documentation work
