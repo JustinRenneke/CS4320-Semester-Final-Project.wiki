@@ -8,3 +8,5 @@
 Admin username: admin@test.com  password:  test  
 General username: user@test.com  password:  test
 
+### User Documentation
+Finalized [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFinalDraft.pdf)
