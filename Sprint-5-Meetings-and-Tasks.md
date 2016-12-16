@@ -3,7 +3,7 @@
 - ~~Add ability to upload script and config files during manifest creation.~~  
 - ~~Add ability to contribute script and config files to existing manifests.~~  
 - Deployment information.
-- Hook up search by name to database.
+- ~~Hook up search by name to database.~~
 
 ###Stretch goals:  
 
