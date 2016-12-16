@@ -47,6 +47,9 @@ Completed 12/7 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-
 UI Enhancements and clean up  
 Completed 12/11 + 12/14 : [Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/ca51a10722f17766247d869d05e2c8c69e2a4694) 
 
-
-
+**Scott Wolcott**  
+Implemented SQL to search by LastName and correctly display uploader name in Browse Manifests view.  
+[Lastname Search Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/2fcdd659d78ffd42d51f7ce4fc563c0ba8d09ade)  
+[Display Names Github Hash](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/commit/c99771cd66d494949510728d612cfbba167b3543)  
+Updated ERD and Description of data structure
   
