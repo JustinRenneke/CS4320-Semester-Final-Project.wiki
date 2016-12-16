@@ -19,6 +19,12 @@ General username: user@test.com  password:  test
 * Reworked create manifest form.
 * Added the ability to upload Script and Config files during manifest creation.  
 
+### User Interface
+General UI cleanup.
+
+### Security
+* Implemented password hashing.
+* Implemented validation step to account creation.
 
 ### User Documentation
 Finalized [User Documentation](https://github.com/JustinRenneke/CS4320-Semester-Final-Project/blob/master/UserDocumentationFinalDraft.pdf)
